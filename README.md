@@ -2,37 +2,48 @@
 
 # cxua-proxy
 
-**Free VPN subscription links — VLESS (Reality / XHTTP / WS / gRPC)**
+**Free VPN subscription links — VLESS (Reality / XHTTP / WS / gRPC) & Hysteria2**
 
 [![License: AGPL-3.0](https://img.shields.io/badge/License-AGPL--3.0-blue.svg)](https://www.gnu.org/licenses/agpl-3.0)
 [![Auto-Update](https://img.shields.io/badge/Auto--Update-every%201%20hour-brightgreen.svg)](#)
-[![Format](https://img.shields.io/badge/Format-vless%3A%2F%2F-blueviolet.svg)](#)
-[![Protocols](https://img.shields.io/badge/Protocols-Reality%20%7C%20XHTTP%20%7C%20WS%20%7C%20gRPC-orange.svg)](#)
-[![Clients](https://img.shields.io/badge/Clients-v2rayN%20%7C%20Nekoray%20%7C%20sing--box%20%7C%20Hiddify%20%7C%20Streisand-informational.svg)](#)
 [![Status](https://img.shields.io/badge/Status-Active-success.svg)](#)
 [![Made with ❤️](https://img.shields.io/badge/Made%20with-%E2%9D%A4%EF%B8%8F-red.svg)](#)
 
 </div>
 
-### What is this?
+### Live status
 
-`cxua-proxy` — a public repository of **free VPN subscription links** in `vless://` format. It is meant to be used as a **subscription URL** in any client that supports VLESS (v2rayN, Nekoray, sing-box, Hiddify, Streisand, etc.).
+_Last update: **2026-12-27 17:58 UTC**_
 
-> ⚠️ **Disclaimer:** This project is for **educational and testing purposes only**. The author does not host any servers, does not guarantee uptime, and is not responsible for how you use these links. Use at your own risk and obey the laws of your country.
+| Metric | Value |
+|---|---|
+| Total alive servers | **40** |
+| VLESS servers | **30** |
+| Hysteria2 servers | **10** |
+| Russia-tagged servers | **13** |
+| Average ping (all) | **3496** ms |
+| Average ping (VLESS) | **60** ms |
+| Average ping (Hysteria2) | **13805** ms |
+| Best protocol right now | **VLESS** |
+| Connection quality | **🔴 Poor** |
 
-### Features
+> **Recommendation:** Use **VLESS** right now — average ping **60 ms** vs Hysteria2 **13805 ms**.
 
--  Free subscription links
--  VLESS with **Reality**, **XHTTP**, **WebSocket**, **gRPC**
--  **Auto-updated every 1 hour** (as new configs appear)
--  Works as a subscription URL — no manual import needed
--  Compatible with v2rayN, Nekoray, sing-box, Hiddify, Streisand
+### Subscription URLs
 
-### Subscription URL
+| File | Description |
+|---|---|
+| [`all.txt`](all.txt) | All alive servers (VLESS + Hysteria2) |
+| [`vless.txt`](vless.txt) | VLESS only |
+| [`hysteria.txt`](hysteria.txt) | Hysteria2 only |
+| [`Russia.txt`](Russia.txt) | Russia-tagged servers |
+
+Main subscription URL:
+
 ```
 https://raw.githubusercontent.com/megaworld12345/cxua-proxy/refs/heads/main/all.txt
 ```
-idk
+
 ### Quick start
 
 **v2rayN (Windows / Linux / macOS)**
@@ -60,15 +71,6 @@ idk
 2. Paste the URL
 3. Update and connect
 
-### Repository structure
-
-```
-cxua-proxy/
-├── all.txt         # all configs
-├── README.md
-└── LICENSE
-```
-
 ### Supported protocols
 
 | Transport | Security | Supported |
@@ -77,6 +79,7 @@ cxua-proxy/
 | XHTTP | Reality | ✅ |
 | WebSocket | TLS | ✅ |
 | gRPC | Reality / TLS | ✅ |
+| Hysteria2 (QUIC/UDP) | TLS | ✅ |
 
 ### License
 
@@ -89,6 +92,3 @@ Pull requests are welcome. If you have working free nodes or improvements to the
 ### Star history
 
 If this repo helps you — give it a ⭐.
-### Star history
-
-如果这个仓库对你有帮助 — 请给个 ⭐。
