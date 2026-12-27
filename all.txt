@@ -1,0 +1,8 @@
+# profile-title: cxua-proxy
+# profile-update-interval: 1
+
+vless://2fe29601-44f7-4c9e-93f0-f21262d3190a@152.89.244.77:443?encryption=none&security=tls&type=ws&fp=firefox&sni=encoderviolet.bezl-self.co.uk&path=%2Fmedia%2Fws%2F#proxy-1
+vless://bafc5142-a35b-4517-9f4d-720de2da9f3e@45.144.53.49:8443?encryption=none&security=reality&type=xhttp&fp=firefox&pbk=9YODtx3Flz7_r4Q8v6t5YaP5lD7Ed7ebZYt4FVjsGVY&sni=api-81ee.qorecache.cc&sid=427501beb89ffaec&path=%2Fedge%2F0ec204dffd44%2F&host=api-81ee.qorecache.cc&mode=auto#proxy-2
+vless://eb61cd28-3131-412d-9948-68c79f178815@177.3.214.49:443?encryption=none&security=reality&type=tcp&fp=firefox&pbk=2LwLDscq3fVaACeFETnFOhK7sg8vt0LMOVWy17mw6VY&sni=idjb.pashalloh.org&sid=da4d87fa&flow=xtls-rprx-vision#proxy-3
+vless://bafc5142-a35b-4517-9f4d-720de2da9f3e@2.26.191.165:8443?encryption=none&security=reality&type=xhttp&fp=firefox&pbk=9YODtx3Flz7_r4Q8v6t5YaP5lD7Ed7ebZYt4FVjsGVY&sni=assets-ed0e.qorecache.cc&sid=427501beb89ffaec&path=%2Fedge%2F0ec204dffd44%2F&host=assets-ed0e.qorecache.cc&mode=auto#proxy-4
+vless://71200edc-e9b3-427c-bb41-e0fee2e09e99@82.24.154.48:443?encryption=none&security=reality&type=xhttp&fp=firefox&pbk=jXycMoma8NE6UN4eELvf9AlUO8O5SMN3mVzWw7ufQiI&sni=13b8dfx.fi6.kettlemoor.icu&sid=4851a20de6da1534&path=%2F1efcba29cf53&mode=auto#proxy-5
