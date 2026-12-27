@@ -1,4 +1,4 @@
-name: Update proxy configs
+name: UpdateProxyConfigs
 
 on:
   schedule:
@@ -8,51 +8,69 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: proxy-update
+  cancel-in-progress: false
+
+env:
+  TZ: Europe/Moscow
+
 jobs:
   update:
     runs-on: ubuntu-latest
+    timeout-minutes: 30
     steps:
-      - name: Update git (SHA-256 support)
-        run: |
-          sudo add-apt-repository -y ppa:git-core/ppa
-          sudo apt-get update -qq
-          sudo apt-get install -y git
-          git --version
-
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
         with:
-          ref: main
-          fetch-depth: 0
+          fetch-depth: 1
+          token: ${{ secrets.GITHUB_TOKEN }}
 
-      - name: Set up Python
-        uses: actions/setup-python@v5
+      - name: Reset to origin/main
+        run: |
+          git fetch origin main --depth=1
+          git reset --hard origin/main
+          git clean -fdx
+
+      - name: Setup Python
+        uses: actions/setup-python@v6
         with:
           python-version: "3.11"
 
       - name: Install dependencies
         run: |
-          sudo apt-get update -qq
-          sudo apt-get install -y curl
+          pip install --upgrade pip
           pip install requests
 
       - name: Fetch and filter configs
         run: python scripts/fetch.py
 
-      - name: Commit changes
+      - name: Show result
+        if: always()
+        run: |
+          echo "=== all.txt ==="
+          wc -l all.txt 2>/dev/null || true
+          head -5 all.txt 2>/dev/null || true
+          echo "=== git status ==="
+          git status --short
+
+      - name: Commit and push
         run: |
           git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
           git add all.txt hysteria.txt vless.txt Russia.txt README.md
+
           if git diff --cached --quiet; then
-            echo "No changes"
-          else
-            git commit -m "Update proxy configs $(date -u +'%Y-%m-%d %H:%M UTC')"
-            git checkout -- .
-            git clean -fd
-            git pull --rebase -X theirs origin main || {
-              git rebase --abort
-              git pull --no-rebase -X theirs origin main
-            }
-            git push
+            echo "Нет изменений для коммита"
+            exit 0
           fi
+
+          git commit -m "🤖 Update proxy configs $(date '+%Y-%m-%d %H:%M:%S MSK')"
+
+          git pull --rebase -X theirs origin main || {
+            git rebase --abort || true
+            git pull --no-rebase -X theirs origin main
+          }
+
+          git push origin main
