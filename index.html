@@ -382,7 +382,7 @@ carousel.addEventListener('mouseleave',restart);
   const n=document.getElementById('serverCount');
   const d=document.getElementById('serverDesc');
   try{
-    const r=await fetch('https://raw.githubusercontent.com/megaworld12345/cxua-proxy/main/subs/all.txt',{cache:'no-store'});
+    const r=await fetch('https://raw.githubusercontent.com/megaworld12345/cxua-proxy/refs/heads/main/all.txt',{cache:'no-store'});
     if(!r.ok) throw 0;
     const t=await r.text();
     const c=t.split('\n').filter(l=>l.trim().startsWith('vless://')).length;
