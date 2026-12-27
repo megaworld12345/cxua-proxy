@@ -13,21 +13,21 @@
 
 ### Live status
 
-_Last update: **2026-12-27 18:09 UTC**_
+_Last update: **2026-12-27 19:58 UTC**_
 
 | Metric | Value |
 |---|---|
-| Total alive servers | **38** |
-| VLESS servers | **29** |
-| Hysteria2 servers | **9** |
-| Russia-tagged servers | **7** |
-| Average ping (all) | **1308** ms |
-| Average ping (VLESS) | **1422** ms |
-| Average ping (Hysteria2) | **939** ms |
-| Best protocol right now | **Hysteria2** |
+| Total alive servers | **35** |
+| VLESS servers | **25** |
+| Hysteria2 servers | **10** |
+| Russia-tagged servers | **4** |
+| Average ping (all) | **893** ms |
+| Average ping (VLESS) | **870** ms |
+| Average ping (Hysteria2) | **952** ms |
+| Best protocol right now | **VLESS** |
 | Connection quality | **🔴 Poor** |
 
-> **Recommendation:** Use **Hysteria2** right now — average ping **939 ms** vs VLESS **1422 ms**.
+> **Recommendation:** Use **VLESS** right now — average ping **870 ms** vs Hysteria2 **952 ms**.
 
 ### Subscription URLs
 
