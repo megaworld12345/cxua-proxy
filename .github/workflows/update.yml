@@ -45,5 +45,9 @@ jobs:
             echo "No changes"
           else
             git commit -m "Update proxy configs $(date -u +'%Y-%m-%d %H:%M UTC')"
+            git pull --rebase -X theirs origin main || {
+              git rebase --abort
+              git pull --no-rebase -X theirs origin main
+            }
             git push
           fi
