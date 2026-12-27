@@ -12,24 +12,38 @@
 </div>
 
 > [!IMPORTANT]
-> **Last update (UTC):** 2026-12-27 20:58 UTC  
-> **Last update (MSK):** 2026-12-27 23:58 MSK
+> **Last update (UTC):** 2026-12-27 21:14 UTC  
+> **Last update (MSK):** 2026-12-28 00:14 MSK
 
 ### Live status
 
 | Metric | Value |
 |---|---|
-| Total alive servers | **45** |
-| VLESS servers | **35** |
-| Hysteria2 servers | **10** |
-| Russia-tagged servers | **10** |
-| Average ping (all) | **1484** ms |
-| Average ping (VLESS) | **1478** ms |
-| Average ping (Hysteria2) | **1508** ms |
+| Total alive servers | **10** |
+| VLESS servers | **10** |
+| Hysteria2 servers | **0** |
+| Russia-tagged servers | **0** |
+| Average ping (all) | **262** ms |
+| Average ping (VLESS) | **262** ms |
+| Average ping (Hysteria2) | **—** ms |
 | Best protocol right now | **VLESS** |
-| Connection quality | **🔴 Poor** |
+| Connection quality | **🟡 Good** |
 
-> **Recommendation:** Use **VLESS** right now — average ping **1478 ms** vs Hysteria2 **1508 ms**.
+> **Recommendation:** Use **VLESS** right now — average ping **262 ms** vs Hysteria2 **— ms**.
+
+### 📱 Mobile status (checked with both sing-box & Xray-core)
+
+| Metric | Value |
+|---|---|
+| Mobile alive servers | **0** |
+| Average mobile ping | **—** ms |
+| Mobile connection quality | **❌ No alive servers** |
+
+#### Top 5 mobile servers
+
+| # | Ping (ms) | Protocol | Server |
+|---|---|---|---|
+| — | — | — | No data |
 
 ### Subscription URLs
 
@@ -39,11 +53,18 @@
 | [`vless.txt`](vless.txt) | VLESS only |
 | [`hysteria.txt`](hysteria.txt) | Hysteria2 only |
 | [`Russia.txt`](Russia.txt) | Russia-tagged servers |
+| [`mobile.txt`](mobile.txt) | Mobile-friendly servers (sing-box + Xray) |
 
 Main subscription URL:
 
 ```
 https://raw.githubusercontent.com/megaworld12345/cxua-proxy/refs/heads/main/all.txt
+```
+
+Mobile subscription URL:
+
+```
+https://raw.githubusercontent.com/megaworld12345/cxua-proxy/refs/heads/main/mobile.txt
 ```
 
 ### Quick start
