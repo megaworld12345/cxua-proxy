@@ -12,24 +12,42 @@
 </div>
 
 > [!IMPORTANT]
-> **Last update (UTC):** 2026-12-27 21:19 UTC  
-> **Last update (MSK):** 2026-12-28 00:19 MSK
+> **Last update (UTC):** 2026-12-27 21:24 UTC  
+> **Last update (MSK):** 2026-12-28 00:24 MSK
 
 ### Live status
 
 | Metric | Value |
 |---|---|
-| Total alive servers | **10** |
-| VLESS servers | **10** |
-| Hysteria2 servers | **0** |
-| Russia-tagged servers | **0** |
-| Average ping (all) | **839** ms |
-| Average ping (VLESS) | **839** ms |
-| Average ping (Hysteria2) | **—** ms |
-| Best protocol right now | **VLESS** |
+| Total alive servers | **30** |
+| VLESS servers | **20** |
+| Hysteria2 servers | **10** |
+| Russia-tagged servers | **1** |
+| Average ping (all) | **970** ms |
+| Average ping (VLESS) | **1133** ms |
+| Average ping (Hysteria2) | **644** ms |
+| Best protocol right now | **Hysteria2** |
 | Connection quality | **🔴 Poor** |
 
-> **Recommendation:** Use **VLESS** right now — average ping **839 ms** vs Hysteria2 **— ms**.
+> **Recommendation:** Use **Hysteria2** right now — average ping **644 ms** vs VLESS **1133 ms**.
+
+### 📱 Mobile devices (from `all.txt`)
+
+| Metric | Value |
+|---|---|
+| Mobile-friendly servers | **30** |
+| Average mobile ping | **970** ms |
+| Mobile connection quality | **🔴 Poor** |
+
+#### Top 5 mobile servers
+
+| # | Ping (ms) | Protocol | Server |
+|---|---|---|---|
+| 1 | 83 | VLESS | `4Mohsen-8e4198f3b2` |
+| 2 | 135 | VLESS | `南非_122803011` |
+| 3 | 138 | VLESS | `4Mohsen-d1d8590766` |
+| 4 | 167 | VLESS | `4Kian-bd9ad530ff` |
+| 5 | 213 | VLESS | `4Jadi-29b6b2f115` |
 
 ### Subscription URLs
 
