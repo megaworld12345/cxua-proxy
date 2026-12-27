@@ -1,16 +1,15 @@
-#!/usr/bin/env python3
-"""
-Собирает VLESS и Hysteria конфиги из источников,
-проверяет TCP-пинг, берёт по 10 рабочих с каждого источника,
-переименовывает теги в proxy-1, proxy-2, ...
-Пишет all.txt, vless.txt, hysteria.txt, Russia.txt и README.md
-"""
+import os
 import re
 import sys
+import json
 import time
-import socket
 import random
+import socket
+import shutil
 import statistics
+import subprocess
+import tempfile
+import urllib.parse
 import concurrent.futures as cf
 from datetime import datetime, timezone
 
@@ -25,88 +24,251 @@ SOURCES = [
 
 HEADER = "# profile-title: cxua-proxy\n# profile-update-interval: 1\n"
 PER_SOURCE = 10
-PING_TIMEOUT = 8.0
-TOTAL_TIMEOUT = 60 * 8
+MAX_CHECK_PER_SOURCE = 120
+CHECK_TIMEOUT = 8          # сек на проверку одного узла
+TOTAL_TIMEOUT = 60 * 6     # общий лимит
+SINGBOX_BIN = "sing-box"
+TEST_URL = "https://www.cloudflare.com/cdn-cgi/trace"
 
 URI_RE = re.compile(r"^(vless|hysteria2|hysteria|hy2)://[^#]+#?", re.I)
-HOSTPORT_RE = re.compile(
-    r"^(?:vless|hysteria2|hysteria|hy2)://[^@]+@(?:\[[^\]]+\]|[^:/?#]+):(\d+)", re.I
-)
-HOST_RE = re.compile(
-    r"^(?:vless|hysteria2|hysteria|hy2)://[^@]+@(\[[^\]]+\]|[^:/?#]+)", re.I
-)
 
 
 def log(msg):
     print(f"[{datetime.now(timezone.utc).strftime('%H:%M:%S')}] {msg}", flush=True)
 
 
-def fetch_source(url):
+# ------------------------- SING-BOX -------------------------
+def ensure_singbox():
+    if shutil.which(SINGBOX_BIN):
+        log(f"sing-box: {shutil.which(SINGBOX_BIN)}")
+        return
+    log("Скачиваем sing-box...")
+    ver = requests.get(
+        "https://api.github.com/repos/SagerNet/sing-box/releases/latest", timeout=20
+    ).json()["tag_name"].lstrip("v")
+    url = (
+        f"https://github.com/SagerNet/sing-box/releases/download/v{ver}/"
+        f"sing-box-{ver}-linux-amd64.tar.gz"
+    )
+    r = requests.get(url, timeout=60)
+    r.raise_for_status()
+    with tempfile.NamedTemporaryFile(suffix=".tar.gz", delete=False) as f:
+        f.write(r.content)
+        tar = f.name
+    subprocess.run(["tar", "-xzf", tar, "-C", "/tmp"], check=True)
+    os.unlink(tar)
+    bin_path = f"/tmp/sing-box-{ver}-linux-amd64/sing-box"
+    os.chmod(bin_path, 0o755)
+    shutil.copy(bin_path, "/usr/local/bin/sing-box")
+    log(f"sing-box установлен: {ver}")
+
+
+# ------------------------- URI -> sing-box outbound -------------------------
+def parse_uri(u: str):
+    p = urllib.parse.urlparse(u)
+    q = urllib.parse.parse_qs(p.query)
+    return p, q
+
+
+def uri_to_outbound(u: str):
+    low = u.lower()
     try:
-        r = requests.get(url, timeout=20, headers={"User-Agent": "Mozilla/5.0"})
-        if r.status_code != 200:
-            log(f"  ! {url} -> HTTP {r.status_code}")
-            return []
-        lines = [ln.strip() for ln in r.text.splitlines()
-                 if ln.strip() and not ln.strip().startswith("#")]
-        log(f"  + {url.split('/')[-1]}: {len(lines)} строк")
-        return lines
-    except Exception as e:
-        log(f"  ! {url} -> {e}")
+        p, q = parse_uri(u)
+    except Exception:
+        return None
+
+    def g(k, default=None):
+        v = q.get(k)
+        return v[0] if v else default
+
+    if low.startswith("vless://"):
+        sec = (g("security", "") or "").lower()
+        typ = (g("type", "tcp") or "tcp").lower()
+        ob = {
+            "type": "vless",
+            "tag": "proxy",
+            "server": p.hostname,
+            "server_port": p.port,
+            "uuid": urllib.parse.unquote(p.username or ""),
+        }
+        if g("flow"):
+            ob["flow"] = g("flow")
+        if sec == "reality":
+            ob["tls"] = {
+                "enabled": True,
+                "server_name": g("sni") or p.hostname,
+                "utls": {"enabled": True, "fingerprint": g("fp", "chrome")},
+                "reality": {
+                    "enabled": True,
+                    "public_key": g("pbk"),
+                    "short_id": g("sid", ""),
+                },
+            }
+        elif sec == "tls":
+            ob["tls"] = {
+                "enabled": True,
+                "server_name": g("sni") or p.hostname,
+                "utls": {"enabled": True, "fingerprint": g("fp", "chrome")},
+            }
+        if typ == "ws":
+            ob["transport"] = {
+                "type": "ws",
+                "path": g("path", "/"),
+                "headers": {"Host": g("host") or g("sni") or p.hostname},
+            }
+        elif typ == "grpc":
+            ob["transport"] = {
+                "type": "grpc",
+                "service_name": g("serviceName", ""),
+            }
+        elif typ == "httpupgrade":
+            ob["transport"] = {
+                "type": "httpupgrade",
+                "path": g("path", "/"),
+                "host": g("host") or g("sni") or p.hostname,
+            }
+        return ob
+
+    if low.startswith(("hysteria2://", "hy2://")):
+        ob = {
+            "type": "hysteria2",
+            "tag": "proxy",
+            "server": p.hostname,
+            "server_port": p.port,
+            "password": urllib.parse.unquote(p.username or ""),
+            "tls": {
+                "enabled": True,
+                "server_name": g("sni") or p.hostname,
+                "insecure": g("insecure", "0") in ("1", "true", "True"),
+            },
+        }
+        if g("obfs"):
+            ob["obfs"] = {
+                "type": g("obfs"),
+                "password": g("obfs-password", ""),
+            }
+        return ob
+
+    return None
+
+
+# ------------------------- ПРОВЕРКА -------------------------
+def check_uri(u: str, port: int) -> tuple[bool, float | None]:
+    ob = uri_to_outbound(u)
+    if not ob:
+        return False, None
+
+    cfg = {
+        "log": {"level": "error"},
+        "inbounds": [{
+            "type": "socks",
+            "listen": "127.0.0.1",
+            "listen_port": port,
+        }],
+        "outbounds": [ob],
+    }
+    with tempfile.NamedTemporaryFile("w", suffix=".json", delete=False) as f:
+        json.dump(cfg, f)
+        cfg_path = f.name
+
+    proc = subprocess.Popen(
+        [SINGBOX_BIN, "run", "-c", cfg_path],
+        stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL,
+    )
+    try:
+        time.sleep(1.2)
+        t0 = time.perf_counter()
+        r = subprocess.run(
+            [
+                "curl", "-s", "-o", "/dev/null", "-w", "%{http_code}",
+                "--max-time", str(CHECK_TIMEOUT),
+                "--socks5-hostname", f"127.0.0.1:{port}",
+                TEST_URL,
+            ],
+            capture_output=True, text=True,
+        )
+        ping = (time.perf_counter() - t0) * 1000
+        ok = r.stdout.strip() == "200"
+        return ok, (ping if ok else None)
+    except Exception:
+        return False, None
+    finally:
+        proc.terminate()
+        try:
+            proc.wait(timeout=3)
+        except Exception:
+            proc.kill()
+        try:
+            os.unlink(cfg_path)
+        except Exception:
+            pass
+
+
+def check_many(uris: list[str], start_port: int = 20000) -> list[tuple[str, float]]:
+    """Параллельно проверяет URI, каждому — свой локальный порт."""
+    if not uris:
         return []
+    results = []
+    with cf.ThreadPoolExecutor(max_workers=12) as ex:
+        futs = {}
+        for i, u in enumerate(uris):
+            futs[ex.submit(check_uri, u, start_port + i)] = u
+        for fut in cf.as_completed(futs):
+            u = futs[fut]
+            try:
+                ok, ping = fut.result()
+                if ok:
+                    results.append((u, ping))
+            except Exception:
+                pass
+    return results
+
+
+# ------------------------- ФИЛЬТР -------------------------
+def validate_uri(u: str) -> bool:
+    low = u.lower()
+    try:
+        p, q = parse_uri(u)
+    except Exception:
+        return False
+
+    if low.startswith("vless://"):
+        if not p.username or not p.hostname or not p.port:
+            return False
+        sec = (q.get("security", [""])[0]).lower()
+        typ = (q.get("type", ["tcp"])[0]).lower()
+        if sec == "reality":
+            if not q.get("pbk") or not q.get("sni"):
+                return False
+        elif sec == "tls":
+            if typ == "ws" and not q.get("path"):
+                return False
+        elif sec == "none":
+            return False
+        else:
+            return False
+        return True
+
+    if low.startswith(("hysteria2://", "hy2://", "hysteria://")):
+        if not p.hostname or not p.port:
+            return False
+        if not (q.get("sni") or q.get("peer")):
+            return False
+        return True
+
+    return False
 
 
 def normalize(line):
     if not URI_RE.match(line):
         return None
-    return line.split()[0]
-
-
-def extract_host_port(line):
-    m = HOSTPORT_RE.match(line)
-    if not m:
-        return None, None
-    h = HOST_RE.match(line).group(1)
-    if h.startswith("[") and h.endswith("]"):
-        h = h[1:-1]
-    return h, int(m.group(1))
-
-
-def tcp_ping(host, port):
-    """Возвращает ping в мс или None."""
-    try:
-        t0 = time.perf_counter()
-        with socket.create_connection((host, port), timeout=PING_TIMEOUT):
-            return (time.perf_counter() - t0) * 1000
-    except Exception:
+    u = line.split()[0]
+    if not validate_uri(u):
         return None
+    return u
 
 
-def check_one(uri):
-    host, port = extract_host_port(uri)
-    if not host or not port:
-        return None
-    return tcp_ping(host, port)
-
-
-def filter_alive(uris):
-    """Возвращает список (uri, ping_ms) только для живых."""
-    if not uris:
-        return []
-    alive = []
-    with cf.ThreadPoolExecutor(max_workers=40) as ex:
-        futs = {ex.submit(check_one, u): u for u in uris}
-        for fut in cf.as_completed(futs):
-            u = futs[fut]
-            try:
-                p = fut.result()
-                if p is not None:
-                    alive.append((u, p))
-            except Exception:
-                pass
-    return alive
-
-
+# ------------------------- ФАЙЛЫ -------------------------
 def set_tag(uri, tag):
     base = uri.split("#", 1)[0]
     return f"{base}#{tag}"
@@ -125,7 +287,7 @@ def is_vless(u):
 
 def is_hysteria(u):
     low = u.lower()
-    return low.startswith("hysteria2://") or low.startswith("hy2://") or low.startswith("hysteria://")
+    return low.startswith(("hysteria2://", "hy2://", "hysteria://"))
 
 
 RU_HINTS = ("russia", "rus", "moscow", "spb", "msk", "siberia", "m9", "рф", "🇷🇺")
@@ -242,18 +404,17 @@ def fmt_ms(x):
     return f"{x:.0f}" if x is not None else "—"
 
 
-def build_readme(selected_with_ping, vless_all, hy_all, ru_all):
+def build_readme(selected, vless_all, hy_all, ru_all):
     def avg(pairs):
-        vals = [p for _, p in pairs]
+        vals = [p for _, p in pairs if p is not None]
         return statistics.mean(vals) if vals else None
 
-    all_avg = avg(selected_with_ping)
-    vless_pairs = [(u, p) for u, p in selected_with_ping if is_vless(u)]
-    hy_pairs = [(u, p) for u, p in selected_with_ping if is_hysteria(u)]
+    all_avg = avg(selected)
+    vless_pairs = [(u, p) for u, p in selected if is_vless(u)]
+    hy_pairs = [(u, p) for u, p in selected if is_hysteria(u)]
     vless_avg = avg(vless_pairs)
     hy_avg = avg(hy_pairs)
 
-    # выбор лучшего протокола: меньше средний пинг + больше живых
     if vless_avg is not None and hy_avg is not None:
         best_proto = "VLESS" if vless_avg <= hy_avg else "Hysteria2"
     elif vless_avg is not None:
@@ -263,19 +424,17 @@ def build_readme(selected_with_ping, vless_all, hy_all, ru_all):
     else:
         best_proto = "—"
 
-    # качество соединения
     if all_avg is None:
         quality = "❌ No alive servers"
-    elif all_avg < 150:
+    elif all_avg < 200:
         quality = "🟢 Excellent"
-    elif all_avg < 300:
+    elif all_avg < 400:
         quality = "🟡 Good"
-    elif all_avg < 600:
+    elif all_avg < 800:
         quality = "🟠 Fair"
     else:
         quality = "🔴 Poor"
 
-    # рекомендация
     if best_proto == "—":
         recommendation = "No working servers found in this update."
     elif best_proto == "VLESS":
@@ -291,7 +450,7 @@ def build_readme(selected_with_ping, vless_all, hy_all, ru_all):
 
     return README_TEMPLATE.format(
         updated=datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
-        total=len(selected_with_ping),
+        total=len(selected),
         vless_n=len(vless_all),
         hy_n=len(hy_all),
         ru_n=len(ru_all),
@@ -307,26 +466,37 @@ def build_readme(selected_with_ping, vless_all, hy_all, ru_all):
 # ------------------------- MAIN -------------------------
 def main():
     start = time.time()
-    log("Старт: загрузка источников")
+    ensure_singbox()
 
+    log("Старт: загрузка источников")
     per_source_results = []
     for url in SOURCES:
-        raw = fetch_source(url)
-        uris = [u for u in (normalize(x) for x in raw) if u]
-        per_source_results.append((url, uris))
+        try:
+            r = requests.get(url, timeout=20, headers={"User-Agent": "Mozilla/5.0"})
+            if r.status_code != 200:
+                log(f"  ! {url} -> HTTP {r.status_code}")
+                per_source_results.append((url, []))
+                continue
+            raw = [ln.strip() for ln in r.text.splitlines()
+                   if ln.strip() and not ln.strip().startswith("#")]
+            uris = [u for u in (normalize(x) for x in raw) if u]
+            log(f"  + {url.split('/')[-1]}: {len(raw)} строк, валидных {len(uris)}")
+            per_source_results.append((url, uris))
+        except Exception as e:
+            log(f"  ! {url} -> {e}")
+            per_source_results.append((url, []))
 
-    log(f"Всего сырых URI: {sum(len(u) for _, u in per_source_results)}")
-
-    selected = []  # list[(uri, ping_ms)]
+    selected = []  # (uri, ping)
     seen = set()
 
     for url, uris in per_source_results:
         random.shuffle(uris)
+        uris = uris[:MAX_CHECK_PER_SOURCE]
         picked = []
-        chunk = 40
+        chunk = 12  # = max_workers
         for i in range(0, len(uris), chunk):
             batch = uris[i:i + chunk]
-            alive = filter_alive(batch)
+            alive = check_many(batch, start_port=20000 + i)
             for u, p in alive:
                 key = u.split("#")[0]
                 if key in seen:
@@ -335,6 +505,7 @@ def main():
                 picked.append((u, p))
                 if len(picked) >= PER_SOURCE:
                     break
+            log(f"    {url.split('/')[-1]}: проверено {min(i+chunk,len(uris))}/{len(uris)}, живых {len(picked)}")
             if len(picked) >= PER_SOURCE:
                 break
             if time.time() - start > TOTAL_TIMEOUT:
@@ -360,11 +531,9 @@ def main():
             f.write(content)
         log(f"  💾 {name}: {content.count(chr(10)) - 2} серверов")
 
-    readme = build_readme(selected, vless_all, hy_all, ru_all)
     with open("README.md", "w", encoding="utf-8") as f:
-        f.write(readme)
+        f.write(build_readme(selected, vless_all, hy_all, ru_all))
     log("  💾 README.md")
-
     log("Готово")
 
 
