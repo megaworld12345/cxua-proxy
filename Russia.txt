@@ -1,0 +1,14 @@
+# profile-title: cxua-proxy
+# profile-update-interval: 1
+vless://e6bc1440-4971-4bd2-a2e0-b4fdea03f889@200.169.180.99:453?security=tls&sni=s11.24buratino.ru&alpn=h2&type=grpc&serviceName=buratino&fp=firefox#proxy-1
+vless://e3566ae8-4934-4ae1-a285-675b71fce80c@94.241.142.35:455?security=tls&sni=s15.24buratino.ru&alpn=h2&type=grpc&serviceName=buratino&fp=qq#proxy-2
+vless://e6bc1440-4971-4bd2-a2e0-b4fdea03f889@200.169.180.99:453?security=tls&sni=s11.24buratino.ru&alpn=h2&type=grpc&serviceName=buratino&fp=safari#proxy-3
+vless://e3566ae8-4934-4ae1-a285-675b71fce80c@94.241.142.35:455?security=tls&sni=s15.24buratino.ru&alpn=h2&type=grpc&serviceName=buratino&fp=chrome#proxy-4
+vless://e6bc1440-4971-4bd2-a2e0-b4fdea03f889@200.169.180.99:453?security=tls&sni=s11.24buratino.ru&alpn=h2&type=grpc&serviceName=buratino&fp=chrome#proxy-5
+vless://e3566ae8-4934-4ae1-a285-675b71fce80c@94.241.142.35:455?security=tls&sni=s15.24buratino.ru&alpn=h2&type=grpc&serviceName=buratino&fp=safari#proxy-6
+vless://e6bc1440-4971-4bd2-a2e0-b4fdea03f889@200.169.180.99:453?security=tls&sni=s11.24buratino.ru&alpn=h2&type=grpc&serviceName=buratino&fp=qq#proxy-7
+vless://e3566ae8-4934-4ae1-a285-675b71fce80c@94.241.142.35:455?security=tls&sni=s15.24buratino.ru&alpn=h2&type=grpc&serviceName=buratino&fp=edge#proxy-8
+vless://e6bc1440-4971-4bd2-a2e0-b4fdea03f889@200.169.180.99:453?security=tls&sni=s11.24buratino.ru&alpn=h2&type=grpc&serviceName=buratino&fp=ios#proxy-9
+hysteria2://87bb2ac4-b7a1-0001-b11d-2107709ea6cb@136.148.83.69:443?insecure=1&sni=szqbx-ru-77dc.my-fade.cloud#proxy-10
+hysteria2://CnVfXXvMzh@72.56.92.120:443/?insecure=1&sni=hys13.wba-pn.ru#proxy-11
+hysteria2://9acefc01-f649-42f8-a09e-9d62414f140b@146.103.102.187:443?sni=docs.blog-forme.ru#proxy-12
