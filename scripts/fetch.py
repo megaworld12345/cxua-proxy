@@ -341,10 +341,13 @@ README_TEMPLATE = """<div align="center">
 | Mobile-friendly servers | **{m_total}** |
 | Average mobile ping | **{m_avg}** ms |
 | Mobile connection quality | **{m_quality}** |
+| Best protocol for mobile right now | **{m_best_proto}** |
+
+> **Mobile recommendation:** {m_recommendation}
 
 #### Top 5 mobile servers
 
-| # | Ping (ms) | Protocol | Server |
+| # | Ping (ms) | Protocol | Link |
 |---|---|---|---|
 {mobile_top_rows}
 
@@ -479,9 +482,38 @@ def build_readme(selected, vless_all, hy_all, ru_all):
     # --- mobile: только из уже проверенных selected (all.txt) ---
     mobile_pool = [(u, p) for u, p in selected if p is not None]
     mobile_sorted = sorted(mobile_pool, key=lambda x: x[1])[:5]
+
+    m_vless = [(u, p) for u, p in mobile_pool if is_vless(u)]
+    m_hy = [(u, p) for u, p in mobile_pool if is_hysteria(u)]
+    m_vless_avg = avg(m_vless)
+    m_hy_avg = avg(m_hy)
+
+    if m_vless_avg is not None and m_hy_avg is not None:
+        m_best_proto = "VLESS" if m_vless_avg <= m_hy_avg else "Hysteria2"
+    elif m_vless_avg is not None:
+        m_best_proto = "VLESS"
+    elif m_hy_avg is not None:
+        m_best_proto = "Hysteria2"
+    else:
+        m_best_proto = "—"
+
+    if m_best_proto == "—":
+        m_recommendation = "No working mobile servers found in this update."
+    elif m_best_proto == "VLESS":
+        m_recommendation = (
+            f"Use **VLESS** on mobile right now — average ping **{fmt_ms(m_vless_avg)} ms** "
+            f"vs Hysteria2 **{fmt_ms(m_hy_avg)} ms**."
+        )
+    else:
+        m_recommendation = (
+            f"Use **Hysteria2** on mobile right now — average ping **{fmt_ms(m_hy_avg)} ms** "
+            f"vs VLESS **{fmt_ms(m_vless_avg)} ms**."
+        )
+
     rows = []
     for i, (u, p) in enumerate(mobile_sorted, 1):
-        rows.append(f"| {i} | {p:.0f} | {proto_of(u)} | `{short_name(u)}` |")
+        link = u if u.lower().startswith("vless://") else f"`{u}`"
+        rows.append(f"| {i} | {p:.0f} | {proto_of(u)} | {link} |")
     mobile_top_rows = "\n".join(rows) if rows else "| — | — | — | No data |"
 
     now_utc = datetime.now(timezone.utc)
@@ -503,6 +535,8 @@ def build_readme(selected, vless_all, hy_all, ru_all):
         m_total=len(mobile_pool),
         m_avg=fmt_ms(all_avg),
         m_quality=quality,
+        m_best_proto=m_best_proto,
+        m_recommendation=m_recommendation,
         mobile_top_rows=mobile_top_rows,
     )
 
