@@ -4,14 +4,13 @@ import sys
 import json
 import time
 import random
-import socket
 import shutil
 import statistics
 import subprocess
 import tempfile
 import urllib.parse
 import concurrent.futures as cf
-from datetime import datetime, timezone
+from datetime import datetime, timezone, timedelta
 
 import requests
 
@@ -20,13 +19,14 @@ SOURCES = [
     "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/refs/heads/main/WHITE-CIDR-RU-all.txt",
     "https://raw.githubusercontent.com/kort0881/vpn-vless-configs-russia/refs/heads/main/data/githubmirror/ru-sni/vless.txt",
     "https://raw.githubusercontent.com/kort0881/vpn-vless-configs-russia/refs/heads/main/data/githubmirror/clean/hysteria2.txt",
+    "https://raw.githubusercontent.com/aneek0/goida-vpn-configs/refs/heads/main/githubmirror/12.txt",
 ]
 
 HEADER = "# profile-title: cxua-proxy\n# profile-update-interval: 1\n"
 PER_SOURCE = 10
 MAX_CHECK_PER_SOURCE = 120
-CHECK_TIMEOUT = 8          # сек на проверку одного узла
-TOTAL_TIMEOUT = 60 * 6     # общий лимит
+CHECK_TIMEOUT = 8
+TOTAL_TIMEOUT = 60 * 6
 SINGBOX_BIN = "sing-box"
 TEST_URL = "https://www.cloudflare.com/cdn-cgi/trace"
 
@@ -34,7 +34,7 @@ URI_RE = re.compile(r"^(vless|hysteria2|hysteria|hy2)://[^#]+#?", re.I)
 
 
 def log(msg):
-    print(f"[{datetime.now(timezone.utc).strftime('%H:%M:%S')}] {msg}", flush=True)
+    print(f"[{datetime.now(timezone.utc).strftime('%H:%M:%S')} UTC] {msg}", flush=True)
 
 
 # ------------------------- SING-BOX -------------------------
@@ -153,7 +153,7 @@ def uri_to_outbound(u: str):
 
 
 # ------------------------- ПРОВЕРКА -------------------------
-def check_uri(u: str, port: int) -> tuple[bool, float | None]:
+def check_uri(u: str, port: int):
     ob = uri_to_outbound(u)
     if not ob:
         return False, None
@@ -204,8 +204,7 @@ def check_uri(u: str, port: int) -> tuple[bool, float | None]:
             pass
 
 
-def check_many(uris: list[str], start_port: int = 20000) -> list[tuple[str, float]]:
-    """Параллельно проверяет URI, каждому — свой локальный порт."""
+def check_many(uris, start_port=20000):
     if not uris:
         return []
     results = []
@@ -316,9 +315,11 @@ README_TEMPLATE = """<div align="center">
 
 </div>
 
-### Live status
+> [!IMPORTANT]
+> **Last update (UTC):** {updated_utc}  
+> **Last update (MSK):** {updated_msk}
 
-_Last update: **{updated}**_
+### Live status
 
 | Metric | Value |
 |---|---|
@@ -448,8 +449,12 @@ def build_readme(selected, vless_all, hy_all, ru_all):
             f"vs VLESS **{fmt_ms(vless_avg)} ms**."
         )
 
+    now_utc = datetime.now(timezone.utc)
+    now_msk = now_utc.astimezone(timezone(timedelta(hours=3)))
+
     return README_TEMPLATE.format(
-        updated=datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
+        updated_utc=now_utc.strftime("%Y-%m-%d %H:%M UTC"),
+        updated_msk=now_msk.strftime("%Y-%m-%d %H:%M MSK"),
         total=len(selected),
         vless_n=len(vless_all),
         hy_n=len(hy_all),
@@ -486,14 +491,14 @@ def main():
             log(f"  ! {url} -> {e}")
             per_source_results.append((url, []))
 
-    selected = []  # (uri, ping)
+    selected = []
     seen = set()
 
     for url, uris in per_source_results:
         random.shuffle(uris)
         uris = uris[:MAX_CHECK_PER_SOURCE]
         picked = []
-        chunk = 12  # = max_workers
+        chunk = 12
         for i in range(0, len(uris), chunk):
             batch = uris[i:i + chunk]
             alive = check_many(batch, start_port=20000 + i)
