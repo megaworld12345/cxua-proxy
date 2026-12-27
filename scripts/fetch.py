@@ -334,6 +334,20 @@ README_TEMPLATE = """<div align="center">
 
 > **Recommendation:** {recommendation}
 
+### 📱 Mobile devices (from `all.txt`)
+
+| Metric | Value |
+|---|---|
+| Mobile-friendly servers | **{m_total}** |
+| Average mobile ping | **{m_avg}** ms |
+| Mobile connection quality | **{m_quality}** |
+
+#### Top 5 mobile servers
+
+| # | Ping (ms) | Protocol | Server |
+|---|---|---|---|
+{mobile_top_rows}
+
 ### Subscription URLs
 
 | File | Description |
@@ -404,6 +418,18 @@ def fmt_ms(x):
     return f"{x:.0f}" if x is not None else "—"
 
 
+def proto_of(u):
+    return "VLESS" if is_vless(u) else ("Hysteria2" if is_hysteria(u) else "Other")
+
+
+def short_name(u):
+    tag = u.split("#", 1)[-1] if "#" in u else ""
+    tag = urllib.parse.unquote(tag).replace("|", "/").strip()
+    if len(tag) > 48:
+        tag = tag[:45] + "..."
+    return tag or urllib.parse.urlparse(u).hostname or "unknown"
+
+
 def build_readme(selected, vless_all, hy_all, ru_all):
     def avg(pairs):
         vals = [p for _, p in pairs if p is not None]
@@ -424,16 +450,18 @@ def build_readme(selected, vless_all, hy_all, ru_all):
     else:
         best_proto = "—"
 
-    if all_avg is None:
-        quality = "❌ No alive servers"
-    elif all_avg < 200:
-        quality = "🟢 Excellent"
-    elif all_avg < 400:
-        quality = "🟡 Good"
-    elif all_avg < 800:
-        quality = "🟠 Fair"
-    else:
-        quality = "🔴 Poor"
+    def quality_of(v):
+        if v is None:
+            return "❌ No alive servers"
+        if v < 200:
+            return "🟢 Excellent"
+        if v < 400:
+            return "🟡 Good"
+        if v < 800:
+            return "🟠 Fair"
+        return "🔴 Poor"
+
+    quality = quality_of(all_avg)
 
     if best_proto == "—":
         recommendation = "No working servers found in this update."
@@ -447,6 +475,14 @@ def build_readme(selected, vless_all, hy_all, ru_all):
             f"Use **Hysteria2** right now — average ping **{fmt_ms(hy_avg)} ms** "
             f"vs VLESS **{fmt_ms(vless_avg)} ms**."
         )
+
+    # --- mobile: только из уже проверенных selected (all.txt) ---
+    mobile_pool = [(u, p) for u, p in selected if p is not None]
+    mobile_sorted = sorted(mobile_pool, key=lambda x: x[1])[:5]
+    rows = []
+    for i, (u, p) in enumerate(mobile_sorted, 1):
+        rows.append(f"| {i} | {p:.0f} | {proto_of(u)} | `{short_name(u)}` |")
+    mobile_top_rows = "\n".join(rows) if rows else "| — | — | — | No data |"
 
     now_utc = datetime.now(timezone.utc)
     now_msk = now_utc.astimezone(timezone(timedelta(hours=3)))
@@ -464,6 +500,10 @@ def build_readme(selected, vless_all, hy_all, ru_all):
         best_proto=best_proto,
         quality=quality,
         recommendation=recommendation,
+        m_total=len(mobile_pool),
+        m_avg=fmt_ms(all_avg),
+        m_quality=quality,
+        mobile_top_rows=mobile_top_rows,
     )
 
 
