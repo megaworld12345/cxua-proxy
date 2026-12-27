@@ -12,45 +12,45 @@
 </div>
 
 > [!IMPORTANT]
-> **Last update (UTC):** 2026-12-27 21:28 UTC  
-> **Last update (MSK):** 2026-12-28 00:28 MSK
+> **Last update (UTC):** 2026-12-27 21:53 UTC  
+> **Last update (MSK):** 2026-12-28 00:53 MSK
 
 ### Live status
 
 | Metric | Value |
 |---|---|
-| Total alive servers | **30** |
-| VLESS servers | **20** |
+| Total alive servers | **20** |
+| VLESS servers | **10** |
 | Hysteria2 servers | **10** |
-| Russia-tagged servers | **1** |
-| Average ping (all) | **1243** ms |
-| Average ping (VLESS) | **1464** ms |
-| Average ping (Hysteria2) | **801** ms |
+| Russia-tagged servers | **2** |
+| Average ping (all) | **1951** ms |
+| Average ping (VLESS) | **2945** ms |
+| Average ping (Hysteria2) | **957** ms |
 | Best protocol right now | **Hysteria2** |
 | Connection quality | **🔴 Poor** |
 
-> **Recommendation:** Use **Hysteria2** right now — average ping **801 ms** vs VLESS **1464 ms**.
+> **Recommendation:** Use **Hysteria2** right now — average ping **957 ms** vs VLESS **2945 ms**.
 
 ### 📱 Mobile devices (from `all.txt`)
 
 | Metric | Value |
 |---|---|
-| Mobile-friendly servers | **30** |
-| Average mobile ping | **1243** ms |
+| Mobile-friendly servers | **20** |
+| Average mobile ping | **1951** ms |
 | Mobile connection quality | **🔴 Poor** |
 | Best protocol for mobile right now | **Hysteria2** |
 
-> **Mobile recommendation:** Use **Hysteria2** on mobile right now — average ping **801 ms** vs VLESS **1464 ms**.
+> **Mobile recommendation:** Use **Hysteria2** on mobile right now — average ping **957 ms** vs VLESS **2945 ms**.
 
 #### Top 5 mobile servers
 
 | # | Ping (ms) | Protocol | Link |
 |---|---|---|---|
-| 1 | 253 | VLESS | vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@38.64.138.26:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#4Sarina-fe58cfce4c |
-| 2 | 281 | VLESS | vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@38.86.135.168:52014?encryption=none&flow=xtls-rprx-vision&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#4FreeIran-cd40446e6c |
-| 3 | 335 | VLESS | vless://d2285863-72f2-4ba5-8046-21f5066877ab@adheres-scruple.quick-cdn.net:443?encryption=none&security=tls&sni=adheres-scruple.quick-cdn.net&fp=chrome&alpn=http%2F1.1&type=ws&host=adheres-scruple.quick-cdn.net&path=%2Fws&insecure=0#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D |
-| 4 | 344 | VLESS | vless://54a84681-99f5-4cff-b42a-832746b0877d@162.159.152.81:443?type=ws&security=tls&sni=xx.jimobenpao.com&path=/&host=xx.jimobenpao.com#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A9%F0%9F%87%AA%20%F0%9F%87%B8%F0%9F%87%AC%20%F0%9F%87%B9%F0%9F%87%BC%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20%5BBL%5D |
-| 5 | 474 | VLESS | vless://d2285863-72f2-4ba5-8046-21f5066877ab@joyfuller-altruists.quick-cdn.net:443?type=ws&security=tls&sni=joyfuller-altruists.quick-cdn.net&fp=firefox&host=joyfuller-altruists.quick-cdn.net&path=%2Fws&encryption=none#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D |
+| 1 | 184 | VLESS | vless://54a84681-99f5-4cff-b42a-832746b0877d@172.64.151.178:443?type=ws&security=tls&sni=xx.jimobenpao.com&path=%2F&host=xx.jimobenpao.com#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A9%F0%9F%87%AA%20%F0%9F%87%AF%F0%9F%87%B5%20%F0%9F%87%B8%F0%9F%87%AC%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20%5BBL%5D |
+| 2 | 235 | VLESS | vless://54a84681-99f5-4cff-b42a-832746b0877d@www.price.com.hk:443?security=tls&fp=chrome&sni=xx.jimobenpao.com&type=ws&headerType=none&host=xx.jimobenpao.com&path=/#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%AF%F0%9F%87%B5%20%F0%9F%87%B8%F0%9F%87%AC%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20%5BBL%5D |
+| 3 | 281 | VLESS | vless://d2285863-72f2-4ba5-8046-21f5066877ab@barbered-mattocks.video-streams.org:443?type=ws&security=tls&path=/ws&sni=barbered-mattocks.video-streams.org&fp=chrome#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D |
+| 4 | 417 | VLESS | vless://d2285863-72f2-4ba5-8046-21f5066877ab@151.101.1.242:443?security=tls&sni=anecdotal-part.video-streams.org&fp=firefox&type=ws&host=anecdotal-part.video-streams.org&path=%2Fws#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D |
+| 5 | 563 | Hysteria2 | `hysteria2://HowdyHysteria2023w0W@51.15.19.206:8443/?sni=t.me&obfs=salamander&obfs-password=HysteriaHowdy&insecure=1#4Nika-f7064dd38b` |
 
 ### Subscription URLs
 
