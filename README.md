@@ -12,45 +12,45 @@
 </div>
 
 > [!IMPORTANT]
-> **Last update (UTC):** 2026-12-28 18:44 UTC  
-> **Last update (MSK):** 2026-12-28 21:44 MSK
+> **Last update (UTC):** 2026-12-28 20:01 UTC  
+> **Last update (MSK):** 2026-12-28 23:01 MSK
 
 ### Live status
 
 | Metric | Value |
 |---|---|
-| Total alive servers | **34** |
-| VLESS servers | **24** |
+| Total alive servers | **30** |
+| VLESS servers | **20** |
 | Hysteria2 servers | **10** |
-| Russia-tagged servers | **6** |
-| Average ping (all) | **1054** ms |
-| Average ping (VLESS) | **1238** ms |
-| Average ping (Hysteria2) | **613** ms |
-| Best protocol right now | **Hysteria2** |
-| Connection quality | **🔴 Poor** |
+| Russia-tagged servers | **2** |
+| Average ping (all) | **463** ms |
+| Average ping (VLESS) | **345** ms |
+| Average ping (Hysteria2) | **698** ms |
+| Best protocol right now | **VLESS** |
+| Connection quality | **🟠 Fair** |
 
-> **Recommendation:** Use **Hysteria2** right now — average ping **613 ms** vs VLESS **1238 ms**.
+> **Recommendation:** Use **VLESS** right now — average ping **345 ms** vs Hysteria2 **698 ms**.
 
 ### 📱 Mobile devices (from `all.txt`)
 
 | Metric | Value |
 |---|---|
-| Mobile-friendly servers | **34** |
-| Average mobile ping | **1054** ms |
-| Mobile connection quality | **🔴 Poor** |
-| Best protocol for mobile right now | **Hysteria2** |
+| Mobile-friendly servers | **30** |
+| Average mobile ping | **463** ms |
+| Mobile connection quality | **🟠 Fair** |
+| Best protocol for mobile right now | **VLESS** |
 
-> **Mobile recommendation:** Use **Hysteria2** on mobile right now — average ping **613 ms** vs VLESS **1238 ms**.
+> **Mobile recommendation:** Use **VLESS** on mobile right now — average ping **345 ms** vs Hysteria2 **698 ms**.
 
 #### Top 5 mobile servers
 
 | # | Ping (ms) | Protocol | Link |
 |---|---|---|---|
-| 1 | 181 | VLESS | vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@67.220.95.130:52014?flow=xtls-rprx-vision&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#4Kian-b24dd65ab2 |
-| 2 | 253 | VLESS | vless://d2285863-72f2-4ba5-8046-21f5066877ab@adheres-scruple.quick-cdn.net:443?security=tls&sni=adheres-scruple.quick-cdn.net&fp=firefox&alpn=http%2F1.1&type=ws&host=adheres-scruple.quick-cdn.net&path=%2Fws&encryption=none#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D |
-| 3 | 262 | VLESS | vless://d2285863-72f2-4ba5-8046-21f5066877ab@imaginary-warren.video-streams.org:443?security=tls&type=ws&path=%2Fws&host=imaginary-warren.video-streams.org&sni=imaginary-warren.video-streams.org&fp=firefox&encryption=none#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D |
-| 4 | 269 | VLESS | vless://d2285863-72f2-4ba5-8046-21f5066877ab@joyfuller-altruists.quick-cdn.net:443?type=ws&security=tls&path=/ws&sni=joyfuller-altruists.quick-cdn.net&fp=chrome#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D |
-| 5 | 285 | VLESS | vless://f2a7b23e-6ec3-432b-8381-5219d80f606f@piracy-android.video-streams.org:443?&security=tls&fp=ios&alpn=http%2F1.1&sni=piracy-android.video-streams.org&type=ws&headerType=none&host=piracy-android.video-streams.org&path=%2Fws#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D |
+| 1 | 163 | VLESS | vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.93.212.223:52014?flow=xtls-rprx-vision&fp=chrome&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#4Sarina-a6a71efe00 |
+| 2 | 165 | VLESS | vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@216.152.155.200:52014?flow=xtls-rprx-vision&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#4Jadi-c794ed012c |
+| 3 | 165 | VLESS | vless://53f00f18-e12b-467e-823f-f003cc7b11eb@74.208.55.79:2053?encryption=none&security=reality&sni=www.apple.com&fp=chrome&pbk=uJFFIQoLQDAx8qUhwptf0Z1ZyO6qukNTo9b1asj1Wk0&sid=792f4a18f25a3fdb&type=tcp#4FreeIran-0e48616091 |
+| 4 | 213 | VLESS | vless://d2285863-72f2-4ba5-8046-21f5066877ab@140.248.145.242:443?security=tls&type=ws&sni=piracy-android.video-streams.org&path=%2Fws&host=piracy-android.video-streams.org&fp=chrome#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D |
+| 5 | 234 | VLESS | vless://d2285863-72f2-4ba5-8046-21f5066877ab@151.101.65.242:443?security=tls&sni=barbered-mattocks.video-streams.org&type=ws&host=barbered-mattocks.video-streams.org&path=%2Fws&fp=firefox&encryption=none#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D |
 
 ### Subscription URLs
 
