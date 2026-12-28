@@ -1,9 +1,6 @@
 # profile-title: cxua-proxy
 # profile-update-interval: 1
-vless://5c7f4f56-22fb-4347-8272-996c8803bc0a@91.220.109.3:444?security=tls&sni=s4.24buratino.ru&alpn=h2&type=grpc&serviceName=buratino&encryption=none&fp=edge#proxy-1
-vless://5c7f4f56-22fb-4347-8272-996c8803bc0a@91.220.109.3:444?security=tls&sni=s4.24buratino.ru&alpn=h2&type=grpc&serviceName=buratino&encryption=none&fp=safari#proxy-2
-vless://ba034b42-0ccb-4bbe-a89d-52c9e1460675@91.220.109.3:455?security=tls&sni=s4.24buratino.ru&alpn=h2&type=grpc&serviceName=buratino&fp=firefox#proxy-3
-vless://d0394f8d-caa8-4fd7-82d3-26a20a430c8b@91.220.109.3:453?security=tls&sni=s4.24buratino.ru&alpn=h2&type=grpc&serviceName=buratino&fp=safari#proxy-4
-vless://ba034b42-0ccb-4bbe-a89d-52c9e1460675@91.220.109.3:455?security=tls&sni=s4.24buratino.ru&alpn=h2&type=grpc&serviceName=buratino&fp=chrome#proxy-5
-hysteria2://NL2026hy@147.45.149.88:8443?insecure=0&sni=nl.nobelchat.ru&obfs=salamander&obfs-password=SalamanderNL2026#proxy-6
-hysteria2://fuONZkOyTqFgecj0pfrlpP12@130.78.30.86:8445?sni=app.cdninkerov.ru#proxy-7
+vless://9548ef84-b54d-41dc-b17c-9da21d52ba82@84.23.54.203:443?flow=xtls-rprx-vision&type=raw&security=reality&sni=ivory-hill.justext.space&pbk=FwPphm8xGAKY6u74WDRVrcVye3A7GdLDfJoNSDWFsFQ&sid=2c6df23e&spx=%2F&fp=edge#proxy-1
+vless://9548ef84-b54d-41dc-b17c-9da21d52ba82@84.23.54.203:443?flow=xtls-rprx-vision&type=raw&security=reality&sni=ivory-hill.justext.space&pbk=FwPphm8xGAKY6u74WDRVrcVye3A7GdLDfJoNSDWFsFQ&sid=2c6df23e&spx=%2F&fp=chrome#proxy-2
+hysteria2://fuONZkOyTqFgecj0pfrlpP12@130.78.30.86:8445?sni=app.cdninkerov.ru#proxy-3
+hysteria2://NL2026hy@147.45.149.88:8443?insecure=0&sni=nl.nobelchat.ru&obfs=salamander&obfs-password=SalamanderNL2026#proxy-4
