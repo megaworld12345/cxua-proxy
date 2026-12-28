@@ -12,45 +12,45 @@
 </div>
 
 > [!IMPORTANT]
-> **Last update (UTC):** 2026-12-28 20:01 UTC  
-> **Last update (MSK):** 2026-12-28 23:01 MSK
+> **Last update (UTC):** 2026-12-28 23:34 UTC  
+> **Last update (MSK):** 2026-12-29 02:34 MSK
 
 ### Live status
 
 | Metric | Value |
 |---|---|
-| Total alive servers | **30** |
-| VLESS servers | **20** |
+| Total alive servers | **36** |
+| VLESS servers | **26** |
 | Hysteria2 servers | **10** |
-| Russia-tagged servers | **2** |
-| Average ping (all) | **463** ms |
-| Average ping (VLESS) | **345** ms |
-| Average ping (Hysteria2) | **698** ms |
-| Best protocol right now | **VLESS** |
-| Connection quality | **🟠 Fair** |
+| Russia-tagged servers | **7** |
+| Average ping (all) | **818** ms |
+| Average ping (VLESS) | **965** ms |
+| Average ping (Hysteria2) | **437** ms |
+| Best protocol right now | **Hysteria2** |
+| Connection quality | **🔴 Poor** |
 
-> **Recommendation:** Use **VLESS** right now — average ping **345 ms** vs Hysteria2 **698 ms**.
+> **Recommendation:** Use **Hysteria2** right now — average ping **437 ms** vs VLESS **965 ms**.
 
 ### 📱 Mobile devices (from `all.txt`)
 
 | Metric | Value |
 |---|---|
-| Mobile-friendly servers | **30** |
-| Average mobile ping | **463** ms |
-| Mobile connection quality | **🟠 Fair** |
-| Best protocol for mobile right now | **VLESS** |
+| Mobile-friendly servers | **36** |
+| Average mobile ping | **818** ms |
+| Mobile connection quality | **🔴 Poor** |
+| Best protocol for mobile right now | **Hysteria2** |
 
-> **Mobile recommendation:** Use **VLESS** on mobile right now — average ping **345 ms** vs Hysteria2 **698 ms**.
+> **Mobile recommendation:** Use **Hysteria2** on mobile right now — average ping **437 ms** vs VLESS **965 ms**.
 
 #### Top 5 mobile servers
 
 | # | Ping (ms) | Protocol | Link |
 |---|---|---|---|
-| 1 | 163 | VLESS | vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.93.212.223:52014?flow=xtls-rprx-vision&fp=chrome&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#4Sarina-a6a71efe00 |
-| 2 | 165 | VLESS | vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@216.152.155.200:52014?flow=xtls-rprx-vision&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#4Jadi-c794ed012c |
-| 3 | 165 | VLESS | vless://53f00f18-e12b-467e-823f-f003cc7b11eb@74.208.55.79:2053?encryption=none&security=reality&sni=www.apple.com&fp=chrome&pbk=uJFFIQoLQDAx8qUhwptf0Z1ZyO6qukNTo9b1asj1Wk0&sid=792f4a18f25a3fdb&type=tcp#4FreeIran-0e48616091 |
-| 4 | 213 | VLESS | vless://d2285863-72f2-4ba5-8046-21f5066877ab@140.248.145.242:443?security=tls&type=ws&sni=piracy-android.video-streams.org&path=%2Fws&host=piracy-android.video-streams.org&fp=chrome#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D |
-| 5 | 234 | VLESS | vless://d2285863-72f2-4ba5-8046-21f5066877ab@151.101.65.242:443?security=tls&sni=barbered-mattocks.video-streams.org&type=ws&host=barbered-mattocks.video-streams.org&path=%2Fws&fp=firefox&encryption=none#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D |
+| 1 | 60 | VLESS | vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@216.106.176.123:52014?flow=xtls-rprx-vision&fp=firefox&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#4Sarina-0a5fa01679 |
+| 2 | 68 | VLESS | vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@173.232.186.34:52014?security=reality&sni=cloudflare.com&fp=random&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#4Jadi-c03b45f7b2 |
+| 3 | 89 | VLESS | vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@149.40.57.135:52014?alpn=h3&flow=xtls-rprx-vision&fp=chrome&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#4Nika-8311435fb7 |
+| 4 | 227 | VLESS | vless://d2285863-72f2-4ba5-8046-21f5066877ab@140.248.149.242:443?path=%2Fws&security=tls&encryption=none&host=barbered-mattocks.video-streams.org&fp=chrome&type=ws&allowInsecure=0&sni=barbered-mattocks.video-streams.org#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D |
+| 5 | 240 | VLESS | vless://d2285863-72f2-4ba5-8046-21f5066877ab@guessable-turnpikes.cdn-content.com:443?path=%2Fws&security=tls&encryption=none&host=guessable-turnpikes.cdn-content.com&fp=chrome&type=ws&allowInsecure=0&sni=guessable-turnpikes.cdn-content.com#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D |
 
 ### Subscription URLs
 
