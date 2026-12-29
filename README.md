@@ -12,45 +12,45 @@
 </div>
 
 > [!IMPORTANT]
-> **Last update (UTC):** 2026-12-29 16:12 UTC  
-> **Last update (MSK):** 2026-12-29 19:12 MSK
+> **Last update (UTC):** 2026-12-29 17:40 UTC  
+> **Last update (MSK):** 2026-12-29 20:40 MSK
 
 ### Live status
 
 | Metric | Value |
 |---|---|
-| Total alive servers | **35** |
-| VLESS servers | **25** |
+| Total alive servers | **30** |
+| VLESS servers | **20** |
 | Hysteria2 servers | **10** |
-| Russia-tagged servers | **1** |
-| Average ping (all) | **1293** ms |
-| Average ping (VLESS) | **1536** ms |
-| Average ping (Hysteria2) | **686** ms |
+| Russia-tagged servers | **2** |
+| Average ping (all) | **857** ms |
+| Average ping (VLESS) | **982** ms |
+| Average ping (Hysteria2) | **607** ms |
 | Best protocol right now | **Hysteria2** |
 | Connection quality | **🔴 Poor** |
 
-> **Recommendation:** Use **Hysteria2** right now — average ping **686 ms** vs VLESS **1536 ms**.
+> **Recommendation:** Use **Hysteria2** right now — average ping **607 ms** vs VLESS **982 ms**.
 
 ### 📱 Mobile devices (from `all.txt`)
 
 | Metric | Value |
 |---|---|
-| Mobile-friendly servers | **35** |
-| Average mobile ping | **1293** ms |
+| Mobile-friendly servers | **30** |
+| Average mobile ping | **857** ms |
 | Mobile connection quality | **🔴 Poor** |
 | Best protocol for mobile right now | **Hysteria2** |
 
-> **Mobile recommendation:** Use **Hysteria2** on mobile right now — average ping **686 ms** vs VLESS **1536 ms**.
+> **Mobile recommendation:** Use **Hysteria2** on mobile right now — average ping **607 ms** vs VLESS **982 ms**.
 
 #### Top 5 mobile servers
 
 | # | Ping (ms) | Protocol | Link |
 |---|---|---|---|
-| 1 | 50 | VLESS | vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@173.232.201.25:52014?encryption=none&flow=xtls-rprx-vision&security=reality&sni=cloudflare.com&fp=chrome&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&type=tcp&headerType=none#4Kian-1fad8dfade |
-| 2 | 159 | VLESS | vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@176.116.34.16:52014?encryption=none&flow=xtls-rprx-vision&security=reality&sni=cloudflare.com&fp=firefox&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&type=tcp&headerType=none#4Sarina-eb77f8f66c |
-| 3 | 249 | VLESS | vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@69.10.173.62:52014?flow=xtls-rprx-vision&fp=chrome&path=%2F&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#4Jadi-8daec10b51 |
-| 4 | 253 | VLESS | vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.93.212.133:52014?flow=xtls-rprx-vision&fp=chrome&host=cloudflare.com&path=%2F&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#4Nika-a960f59702 |
-| 5 | 473 | VLESS | vless://41e54103-6c7e-44b3-86f1-5b052e09c312@104.17.144.67:443?security=tls&type=ws&path=%2F%3Fed%3D2048&host=baipiao-ddz.pages.dev&packetEncoding=xudp&sni=baipiao-ddz.pages.dev&fp=chrome#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%F0%9F%87%B8%F0%9F%87%AC%20%7C%20%5BBL%5D |
+| 1 | 169 | VLESS | vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.93.212.232:52014?flow=xtls-rprx-vision&fp=chrome&host=cloudflare.com&path=%2F&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#4Kian-33180088d2 |
+| 2 | 278 | VLESS | vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@167.88.61.227:52014?flow=xtls-rprx-vision&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#4Mohsen-aa3acf9b58 |
+| 3 | 285 | VLESS | vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@69.10.173.62:52014?flow=xtls-rprx-vision&fp=chrome&path=%2F&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#4Jadi-8daec10b51 |
+| 4 | 479 | VLESS | vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@172.99.189.30:52014?flow=xtls-rprx-vision&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#4Jadi-ff0c30d556 |
+| 5 | 486 | Hysteria2 | `hysteria2://NL2026hy@147.45.149.88:8443?insecure=0&sni=nl.nobelchat.ru&obfs=salamander&obfs-password=SalamanderNL2026#Tel-%40ProxyMtAlpha%F0%9F%AA%86%205` |
 
 ### Subscription URLs
 
