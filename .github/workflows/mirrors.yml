@@ -2,12 +2,12 @@ name: Update Mirrors.txt
 
 on:
   schedule:
-    # каждые 6 часов
     - cron: "0 */6 * * *"
   workflow_dispatch:
   push:
+    branches: [main]
     paths:
-      - "make_mirrors.py"
+      - "scripts/make_mirrors.py"
       - ".github/workflows/mirrors.yml"
 
 permissions:
@@ -16,6 +16,7 @@ permissions:
 jobs:
   build-mirrors:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - name: Checkout repo
         uses: actions/checkout@v4
@@ -25,8 +26,16 @@ jobs:
         with:
           python-version: "3.11"
 
-      - name: Generate Mirrors.txt
-        run: python make_mirrors.py --out Mirrors.txt --timeout 8
+      - name: List repo files (debug)
+        run: |
+          pwd
+          ls -la
+          ls -la scripts || true
+          find . -maxdepth 3 -name "make_mirrors.py" -print
+
+      - name: Generating Mirrors.txt
+        timeout-minutes: 5
+        run: python scripts/make_mirrors.py --out Mirrors.txt --timeout 5
 
       - name: Commit and push if changed
         run: |
@@ -34,7 +43,7 @@ jobs:
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add Mirrors.txt
           if git diff --cached --quiet; then
-            echo "Mirrors.txt не изменился"
+            echo "Mirrors.txt doesn't changed"
           else
             git commit -m "chore: update Mirrors.txt"
             git push
