@@ -12,45 +12,45 @@
 </div>
 
 > [!IMPORTANT]
-> **Last update (UTC):** 2026-12-30 08:44 UTC  
-> **Last update (MSK):** 2026-12-30 11:44 MSK
+> **Last update (UTC):** 2026-12-30 11:10 UTC  
+> **Last update (MSK):** 2026-12-30 14:10 MSK
 
 ### Live status
 
 | Metric | Value |
 |---|---|
-| Total alive servers | **40** |
-| VLESS servers | **30** |
+| Total alive servers | **35** |
+| VLESS servers | **25** |
 | Hysteria2 servers | **10** |
-| Russia-tagged servers | **5** |
-| Average ping (all) | **710** ms |
-| Average ping (VLESS) | **763** ms |
-| Average ping (Hysteria2) | **550** ms |
+| Russia-tagged servers | **3** |
+| Average ping (all) | **784** ms |
+| Average ping (VLESS) | **897** ms |
+| Average ping (Hysteria2) | **501** ms |
 | Best protocol right now | **Hysteria2** |
 | Connection quality | **🟠 Fair** |
 
-> **Recommendation:** Use **Hysteria2** right now — average ping **550 ms** vs VLESS **763 ms**.
+> **Recommendation:** Use **Hysteria2** right now — average ping **501 ms** vs VLESS **897 ms**.
 
 ### 📱 Mobile devices (from `all.txt`)
 
 | Metric | Value |
 |---|---|
-| Mobile-friendly servers | **40** |
-| Average mobile ping | **710** ms |
+| Mobile-friendly servers | **35** |
+| Average mobile ping | **784** ms |
 | Mobile connection quality | **🟠 Fair** |
 | Best protocol for mobile right now | **Hysteria2** |
 
-> **Mobile recommendation:** Use **Hysteria2** on mobile right now — average ping **550 ms** vs VLESS **763 ms**.
+> **Mobile recommendation:** Use **Hysteria2** on mobile right now — average ping **501 ms** vs VLESS **897 ms**.
 
 #### Top 5 mobile servers
 
 | # | Ping (ms) | Protocol | Link |
 |---|---|---|---|
-| 1 | 123 | VLESS | vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@173.232.182.43:52014?encryption=none&flow=xtls-rprx-vision&security=reality&sni=cloudflare.com&fp=chrome&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&type=tcp&headerType=none#CA%E5%8A%A0%E6%8B%BF%E5%A4%A7%28mibei77.com%20%E7%B1%B3%E8%B4%9D%E8%8A%82%E7%82%B9%E5%88%86%E4%BA%AB%29 |
-| 2 | 136 | VLESS | vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@216.106.176.112:52014?encryption=none&security=reality&sni=cloudflare.com&fp=random&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&type=tcp#4Mohsen-d1d8590766 |
-| 3 | 155 | VLESS | vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.93.212.16:52014?&security=reality&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=random&sni=cloudflare.com&type=tcp&headerType=none&host=cloudflare.com&path=%2F#%E4%B9%8C%E5%85%8B%E5%85%B0_123012161 |
-| 4 | 193 | VLESS | vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@64.50.179.16:52014?flow=xtls-rprx-vision&fp=chrome&host=cloudflare.com&path=%2F&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#4FreeIran-8755fcbc15 |
-| 5 | 216 | VLESS | vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@68.67.199.106:52014?encryption=none&flow=xtls-rprx-vision&security=reality&sni=cloudflare.com&fp=chrome&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&type=tcp&headerType=none#4FreeIran-fa7501469d |
+| 1 | 47 | VLESS | vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@142.202.49.74:52014?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=cloudflare.com&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#4Sarina-9885e47acb |
+| 2 | 122 | VLESS | vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@68.233.32.21:52014?security=reality&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=random&sni=cloudflare.com&flow=xtls-rprx-vision&type=tcp#4Mohsen-04d9a7dfe3 |
+| 3 | 128 | VLESS | vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@38.91.101.52:52014?flow=xtls-rprx-vision&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#4Nika-0cbc4af328 |
+| 4 | 144 | VLESS | vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@169.197.141.182:52014?&security=reality&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=random&sni=cloudflare.com&type=tcp&headerType=none&host=cloudflare.com&path=%2F#4Jadi-114790179f |
+| 5 | 166 | VLESS | vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@173.232.182.142:52014?encryption=none&flow=xtls-rprx-vision&security=reality&sni=cloudflare.com&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&type=tcp&headerType=none#US%E7%BE%8E%E5%9B%BD%28mibei77.com%20%E7%B1%B3%E8%B4%9D%E8%8A%82%E7%82%B9%E5%88%86%E4%BA%AB%29 |
 
 ### Subscription URLs
 
