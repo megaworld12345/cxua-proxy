@@ -58,7 +58,7 @@ def build_mirrors(sources: list, timeout: float) -> str:
 
     results = {src: [] for src in sources}
 
-    print(f"Cheking {len(tasks)} URL(timeout={timeout}s)...", flush=True)
+    print(f"Checking {len(tasks)} URL(timeout={timeout}s)...", flush=True)
     with ThreadPoolExecutor(max_workers=8) as pool:
         future_map = {pool.submit(check_url, v, timeout): (src, v) for src, v in tasks}
         for fut in as_completed(future_map):
@@ -67,8 +67,7 @@ def build_mirrors(sources: list, timeout: float) -> str:
                 ok = fut.result()
             except Exception:
                 ok = False
-            status = "ok" if ok else "fail"
-            print(f"  [{status}] {v}", flush=True)
+            print(f"  [{'ok' if ok else 'fail'}] {v}", flush=True)
             if ok and v != src:
                 results[src].append(v)
 
@@ -80,14 +79,14 @@ def build_mirrors(sources: list, timeout: float) -> str:
             if v in results[src]:
                 lines.append("    " + v)
         if not results[src]:
-            lines.append("    # No mirrors found")
+            lines.append("    # No Mirrors found")
         lines.append("")
     return "\n".join(lines).rstrip() + "\n"
 
 
 def main() -> None:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--out", default=os.path.join(os.path.dirname(__file__), "Mirrors.txt"))
+    ap.add_argument("--out", default="Mirrors.txt")
     ap.add_argument("--timeout", type=float, default=5.0)
     args = ap.parse_args()
     text = build_mirrors(SOURCES, args.timeout)
