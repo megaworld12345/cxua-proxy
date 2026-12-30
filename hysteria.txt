@@ -1,12 +1,12 @@
 # profile-title: cxua-proxy
 # profile-update-interval: 1
-hysteria2://HowdyHysteria2023w0W@51.15.19.206:8443/?sni=t.me&obfs=salamander&obfs-password=HysteriaHowdy&insecure=1#proxy-1
-hysteria2://capadm912be8e6%3AoOFamDlufuLeHFOMNHg5qoj1@212.227.235.66:8444?sni=vpn.local&insecure=1&obfs=salamander&obfs-password=DPFFQi18XEIWDuvG#proxy-2
-hysteria2://1beb216e3f60aea9555dae60d219a5ca@152-69-231-175.liao.kdns.fr:50160?insecure=1&sni=127.0.0.1#proxy-3
-hysteria2://capadm402393c2%3Auk15uClm0Ae650GD90o5vUPU@51.89.194.151:8446?sni=vpn.local&insecure=1&obfs=salamander&obfs-password=z7p1VKRZWIVDbzXl#proxy-4
-hysteria2://kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU@172.233.38.94:47751?insecure=1&alpn=h3&sni=api.push.apple.com&obfs=salamander&obfs-password=wyoOcudctAvHXATWFq6_2dNYgOD3htWY#proxy-5
-hysteria2://kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU@172.235.182.106:47751?insecure=1&obfs=salamander&obfs-password=wyoOcudctAvHXATWFq6_2dNYgOD3htWY&sni=api.push.apple.com#proxy-6
-hysteria2://5wnfo81jw35128k0@31.76.27.151:48295/?obfs=salamander&obfs-password=141bykif4148rtll&sni=31.76.27.151#proxy-7
-hysteria2://capadm912be8e6%3AoOFamDlufuLeHFOMNHg5qoj1@212.227.235.66:8447?insecure=1&obfs=salamander&obfs-password=DPFFQi18XEIWDuvG&sni=vpn.local#proxy-8
-hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@vpn-fr-001.fastervpn.world:443?insecure=1&sni=vpn-fr-001.fastervpn.world#proxy-9
-hysteria2://kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU@172.239.237.61:47751?insecure=1&obfs=salamander&obfs-password=wyoOcudctAvHXATWFq6_2dNYgOD3htWY&sni=api.push.apple.com#proxy-10
+hysteria2://kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU@172.233.38.94:47751?insecure=1&obfs=salamander&obfs-password=wyoOcudctAvHXATWFq6_2dNYgOD3htWY&sni=api.push.apple.com#proxy-1
+hysteria2://5wnfo81jw35128k0@31.76.27.151:48295?insecure=0&sni=31.76.27.151&obfs=salamander&obfs-password=141bykif4148rtll#proxy-2
+hysteria2://HowdyHysteria2023w0W@51.15.19.206:8443/?sni=t.me&obfs=salamander&obfs-password=HysteriaHowdy&insecure=1#proxy-3
+hysteria2://lcukeQcjj91y5esgo4RzHjczY4Dv4UJy@66.42.62.253:443?insecure=1&obfs=salamander&obfs-password=DjFbPdJgVUbY3WtH3TgAn6T5Mkxqw6OY&sni=www.cloudflare.com#proxy-4
+hysteria2://f50c6965-df53-46fb-8015-bb7633af6835@45.132.245.195:57733/?sni=qq.edgeo.site&insecure=1#proxy-5
+hysteria2://28b48446ccb714a831ed40b9dbd845e9@104.105.95.80:52446?insecure=1&sni=api.push.apple.com&obfs=salamander&obfs-password=38db7215428a2328ac66f512b3782c7d#proxy-6
+hysteria2://kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU@172.235.164.147:47751?insecure=1&obfs=salamander&obfs-password=wyoOcudctAvHXATWFq6_2dNYgOD3htWY&sni=api.push.apple.com#proxy-7
+hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@171.22.183.158:42848?insecure=0&security=tls&sni=171.22.183.158#proxy-8
+hysteria2://b652305a-0c63-4527-8cb3-0ea582076124@23.81.37.216:2443?security=tls&insecure=0&sni=wa.freeguard.org#proxy-9
+hysteria2://dongtaiwang.com@62.210.124.146:22000/?insecure=1&sni=www.microsoft.com#proxy-10
