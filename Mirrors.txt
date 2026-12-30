@@ -1,0 +1,13 @@
+https://raw.githubusercontent.com/megaworld12345/cxua-proxy/refs/heads/main/all.txt
+    https://cdn.jsdelivr.net/gh/megaworld12345/cxua-proxy@main/all.txt
+    https://gcore.jsdelivr.net/gh/megaworld12345/cxua-proxy@main/all.txt
+    https://cdn.statically.io/gh/megaworld12345/cxua-proxy/main/all.txt
+    https://ghproxy.net/https://raw.githubusercontent.com/megaworld12345/cxua-proxy/refs/heads/main/all.txt
+    https://gh-proxy.com/https://raw.githubusercontent.com/megaworld12345/cxua-proxy/refs/heads/main/all.txt
+
+https://raw.githubusercontent.com/megaworld12345/cxua-proxy/refs/heads/main/Russia.txt
+    https://cdn.jsdelivr.net/gh/megaworld12345/cxua-proxy@main/Russia.txt
+    https://gcore.jsdelivr.net/gh/megaworld12345/cxua-proxy@main/Russia.txt
+    https://cdn.statically.io/gh/megaworld12345/cxua-proxy/main/Russia.txt
+    https://ghproxy.net/https://raw.githubusercontent.com/megaworld12345/cxua-proxy/refs/heads/main/Russia.txt
+    https://gh-proxy.com/https://raw.githubusercontent.com/megaworld12345/cxua-proxy/refs/heads/main/Russia.txt
