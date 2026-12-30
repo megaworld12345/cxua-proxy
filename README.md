@@ -12,45 +12,45 @@
 </div>
 
 > [!IMPORTANT]
-> **Last update (UTC):** 2026-12-30 20:29 UTC  
-> **Last update (MSK):** 2026-12-30 23:29 MSK
+> **Last update (UTC):** 2026-12-30 20:56 UTC  
+> **Last update (MSK):** 2026-12-30 23:56 MSK
 
 ### Live status
 
 | Metric | Value |
 |---|---|
-| Total alive servers | **31** |
-| VLESS servers | **21** |
+| Total alive servers | **30** |
+| VLESS servers | **20** |
 | Hysteria2 servers | **10** |
 | Russia-tagged servers | **4** |
-| Average ping (all) | **1358** ms |
-| Average ping (VLESS) | **1676** ms |
-| Average ping (Hysteria2) | **692** ms |
+| Average ping (all) | **863** ms |
+| Average ping (VLESS) | **971** ms |
+| Average ping (Hysteria2) | **646** ms |
 | Best protocol right now | **Hysteria2** |
 | Connection quality | **🔴 Poor** |
 
-> **Recommendation:** Use **Hysteria2** right now — average ping **692 ms** vs VLESS **1676 ms**.
+> **Recommendation:** Use **Hysteria2** right now — average ping **646 ms** vs VLESS **971 ms**.
 
 ### 📱 Mobile devices (from `all.txt`)
 
 | Metric | Value |
 |---|---|
-| Mobile-friendly servers | **31** |
-| Average mobile ping | **1358** ms |
+| Mobile-friendly servers | **30** |
+| Average mobile ping | **863** ms |
 | Mobile connection quality | **🔴 Poor** |
 | Best protocol for mobile right now | **Hysteria2** |
 
-> **Mobile recommendation:** Use **Hysteria2** on mobile right now — average ping **692 ms** vs VLESS **1676 ms**.
+> **Mobile recommendation:** Use **Hysteria2** on mobile right now — average ping **646 ms** vs VLESS **971 ms**.
 
 #### Top 5 mobile servers
 
 | # | Ping (ms) | Protocol | Link |
 |---|---|---|---|
-| 1 | 102 | VLESS | vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@15.204.106.176:52014?flow=xtls-rprx-vision&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#4Mohsen-66d3bce366 |
-| 2 | 103 | VLESS | vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@173.232.201.52:52014?flow=xtls-rprx-vision&fp=chrome&path=%2F&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#4FreeIran-146a46a4f4 |
-| 3 | 336 | VLESS | vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@23.154.136.45:52014?security=reality&sni=cloudflare.com&fp=random&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#4Kian-7854de4648 |
-| 4 | 568 | Hysteria2 | `hysteria2://capadm402393c2%3Auk15uClm0Ae650GD90o5vUPU@51.89.194.151:8446?sni=vpn.local&insecure=1&obfs=salamander&obfs-password=z7p1VKRZWIVDbzXl#4Nika-2e6e11d13e` |
-| 5 | 579 | VLESS | vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@87.82.61.16:52014?security=reality&type=tcp&packetEncoding=xudp&sni=cloudflare.com&fp=chrome&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&encryption=none#%F0%9F%87%AC%F0%9F%87%A7GB_114%7C525KB%2Fs%7CM003-260806%20%5B62af38b38fc3%5D |
+| 1 | 136 | VLESS | vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@216.152.155.73:52014?flow=xtls-rprx-vision&security=reality&sni=cloudflare.com&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#4Mohsen-ac42d0b13e |
+| 2 | 149 | VLESS | vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@38.110.1.250:52014?security=reality&sni=cloudflare.com&fp=chrome&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#4Nika-67fe16e78d |
+| 3 | 173 | VLESS | vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@38.91.101.118:52014?flow=xtls-rprx-vision&security=reality&sni=cloudflare.com&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#4Sarina-8d86b748d1 |
+| 4 | 231 | VLESS | vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@68.67.199.133:52014?encryption=none&flow=xtls-rprx-vision&security=reality&sni=cloudflare.com&fp=firefox&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&type=tcp&headerType=none#4Kian-cc0987ac6f |
+| 5 | 380 | Hysteria2 | `hysteria2://capadm912be8e6%3AoOFamDlufuLeHFOMNHg5qoj1@212.227.235.66:8444?sni=vpn.local&insecure=1&obfs=salamander&obfs-password=DPFFQi18XEIWDuvG#4Nika-15eafc4fce` |
 
 ### Subscription URLs
 
