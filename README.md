@@ -12,54 +12,54 @@
 </div>
 
 > [!IMPORTANT]
-> **Last update (UTC):** 2026-12-30 16:09 UTC  
-> **Last update (MSK):** 2026-12-30 19:09 MSK
+> **Last update (UTC):** 2026-12-30 20:29 UTC  
+> **Last update (MSK):** 2026-12-30 23:29 MSK
 
 ### Live status
 
 | Metric | Value |
 |---|---|
-| Total alive servers | **38** |
-| VLESS servers | **28** |
+| Total alive servers | **31** |
+| VLESS servers | **21** |
 | Hysteria2 servers | **10** |
-| Russia-tagged servers | **9** |
-| Average ping (all) | **886** ms |
-| Average ping (VLESS) | **1012** ms |
-| Average ping (Hysteria2) | **533** ms |
+| Russia-tagged servers | **4** |
+| Average ping (all) | **1358** ms |
+| Average ping (VLESS) | **1676** ms |
+| Average ping (Hysteria2) | **692** ms |
 | Best protocol right now | **Hysteria2** |
 | Connection quality | **🔴 Poor** |
 
-> **Recommendation:** Use **Hysteria2** right now — average ping **533 ms** vs VLESS **1012 ms**.
+> **Recommendation:** Use **Hysteria2** right now — average ping **692 ms** vs VLESS **1676 ms**.
 
 ### 📱 Mobile devices (from `all.txt`)
 
 | Metric | Value |
 |---|---|
-| Mobile-friendly servers | **38** |
-| Average mobile ping | **886** ms |
+| Mobile-friendly servers | **31** |
+| Average mobile ping | **1358** ms |
 | Mobile connection quality | **🔴 Poor** |
 | Best protocol for mobile right now | **Hysteria2** |
 
-> **Mobile recommendation:** Use **Hysteria2** on mobile right now — average ping **533 ms** vs VLESS **1012 ms**.
+> **Mobile recommendation:** Use **Hysteria2** on mobile right now — average ping **692 ms** vs VLESS **1676 ms**.
 
 #### Top 5 mobile servers
 
 | # | Ping (ms) | Protocol | Link |
 |---|---|---|---|
-| 1 | 121 | VLESS | vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@216.152.155.199:52014?flow=xtls-rprx-vision&fp=random&path=%2F&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#4Kian-bf354bc63e |
-| 2 | 126 | VLESS | vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@162.251.60.45:52014?flow=xtls-rprx-vision&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#4Kian-00f78c5292 |
-| 3 | 167 | VLESS | vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@173.232.182.7:52014?encryption=none&flow=xtls-rprx-vision&security=reality&sni=cloudflare.com&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&type=tcp&headerType=none#US |
-| 4 | 178 | VLESS | vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@207.210.125.7:52014?flow=xtls-rprx-vision&fp=chrome&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#4Nika-66c701e3dd |
-| 5 | 361 | Hysteria2 | `hysteria2://kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU@172.233.38.94:47751?insecure=1&obfs=salamander&obfs-password=wyoOcudctAvHXATWFq6_2dNYgOD3htWY&sni=api.push.apple.com#4Nika-cce35c2775` |
+| 1 | 102 | VLESS | vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@15.204.106.176:52014?flow=xtls-rprx-vision&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#4Mohsen-66d3bce366 |
+| 2 | 103 | VLESS | vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@173.232.201.52:52014?flow=xtls-rprx-vision&fp=chrome&path=%2F&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#4FreeIran-146a46a4f4 |
+| 3 | 336 | VLESS | vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@23.154.136.45:52014?security=reality&sni=cloudflare.com&fp=random&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#4Kian-7854de4648 |
+| 4 | 568 | Hysteria2 | `hysteria2://capadm402393c2%3Auk15uClm0Ae650GD90o5vUPU@51.89.194.151:8446?sni=vpn.local&insecure=1&obfs=salamander&obfs-password=z7p1VKRZWIVDbzXl#4Nika-2e6e11d13e` |
+| 5 | 579 | VLESS | vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@87.82.61.16:52014?security=reality&type=tcp&packetEncoding=xudp&sni=cloudflare.com&fp=chrome&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&encryption=none#%F0%9F%87%AC%F0%9F%87%A7GB_114%7C525KB%2Fs%7CM003-260806%20%5B62af38b38fc3%5D |
 
 ### Subscription URLs
 
-| File | Description | Mirror |
-|---|---|---|
-| [`all.txt`](all.txt) | All alive servers (VLESS + Hysteria2) | https://gh-proxy.org/https://raw.githubusercontent.com/megaworld12345/cxua-proxy/refs/heads/main/all.txt |
-| [`vless.txt`](vless.txt) | VLESS only | https://gh-proxy.org/https://raw.githubusercontent.com/megaworld12345/cxua-proxy/refs/heads/main/vless.txt |
-| [`hysteria.txt`](hysteria.txt) | Hysteria2 only | https://gh-proxy.org/https://raw.githubusercontent.com/megaworld12345/cxua-proxy/refs/heads/main/hysteria.txt |
-| [`Russia.txt`](Russia.txt) | Russia-tagged servers | https://v4.gh-proxy.org/https://raw.githubusercontent.com/megaworld12345/cxua-proxy/refs/heads/main/Russia.txt |
+| File | Description |
+|---|---|
+| [`all.txt`](all.txt) | All alive servers (VLESS + Hysteria2) |
+| [`vless.txt`](vless.txt) | VLESS only |
+| [`hysteria.txt`](hysteria.txt) | Hysteria2 only |
+| [`Russia.txt`](Russia.txt) | Russia-tagged servers |
 
 Main subscription URL:
 
