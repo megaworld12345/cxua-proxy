@@ -54,12 +54,12 @@
 
 ### Subscription URLs
 
-| File | Description |
-|---|---|
-| [`all.txt`](all.txt) | All alive servers (VLESS + Hysteria2) |
-| [`vless.txt`](vless.txt) | VLESS only |
-| [`hysteria.txt`](hysteria.txt) | Hysteria2 only |
-| [`Russia.txt`](Russia.txt) | Russia-tagged servers |
+| File | Description | Mirror |
+|---|---|---|
+| [`all.txt`](all.txt) | All alive servers (VLESS + Hysteria2) | https://gh-proxy.org/https://raw.githubusercontent.com/megaworld12345/cxua-proxy/refs/heads/main/all.txt |
+| [`vless.txt`](vless.txt) | VLESS only | https://gh-proxy.org/https://raw.githubusercontent.com/megaworld12345/cxua-proxy/refs/heads/main/vless.txt |
+| [`hysteria.txt`](hysteria.txt) | Hysteria2 only | https://gh-proxy.org/https://raw.githubusercontent.com/megaworld12345/cxua-proxy/refs/heads/main/hysteria.txt |
+| [`Russia.txt`](Russia.txt) | Russia-tagged servers | https://v4.gh-proxy.org/https://raw.githubusercontent.com/megaworld12345/cxua-proxy/refs/heads/main/Russia.txt |
 
 Main subscription URL:
 
