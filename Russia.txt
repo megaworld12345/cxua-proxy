@@ -1,4 +1,8 @@
 # profile-title: cxua-proxy
 # profile-update-interval: 1
-vless://06285b43-b428-4512-9e49-715154406d4a@plcdn-a1.msemse.ru:443?&security=reality&flow=xtls-rprx-vision&pbk=0pHfu_qLUW9ZwWoc-XD86zA3eunem5_xCptVmBs3lTA&sid=58b281371fb21d07&fp=firefox&sni=plcdn-a1.msemse.ru&type=tcp&headerType=none&host=plcdn-a1.msemse.ru&path=%2F#proxy-1
-hysteria2://capadm912be8e6%3AoOFamDlufuLeHFOMNHg5qoj1@212.227.235.66:8444?sni=vpn.local&insecure=1&obfs=salamander&obfs-password=DPFFQi18XEIWDuvG#proxy-2
+vless://06285b43-b428-4512-9e49-715154406d4a@plcdn-a1.msemse.ru:443?security=reality&encryption=none&pbk=0pHfu_qLUW9ZwWoc-XD86zA3eunem5_xCptVmBs3lTA&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=plcdn-a1.msemse.ru&sid=58b281371fb21d07#proxy-1
+vless://06285b43-b428-4512-9e49-715154406d4a@plcdn-a1.msemse.ru:443?encryption=none&security=reality&sni=plcdn-a1.msemse.ru&fp=random&flow=xtls-rprx-vision&pbk=0pHfu_qLUW9ZwWoc-XD86zA3eunem5_xCptVmBs3lTA&sid=58b281371fb21d07#proxy-2
+vless://06285b43-b428-4512-9e49-715154406d4a@plcdn-a1.msemse.ru:443?&security=reality&flow=xtls-rprx-vision&pbk=0pHfu_qLUW9ZwWoc-XD86zA3eunem5_xCptVmBs3lTA&sid=58b281371fb21d07&fp=firefox&sni=plcdn-a1.msemse.ru&type=tcp&headerType=none&host=plcdn-a1.msemse.ru&path=%2F#proxy-3
+vless://cfdece4b-8f92-0bb8-a9ff-ccc48dc92125@89.208.223.168:3443?security=reality&encryption=none&pbk=IsDi4aJ4kZQYpT7DxBGP1gluEyaFgPUz-6uGqLOZowc&headerType=&type=tcp&flow=xtls-rprx-vision&sni=admin.o3t.ru&allowInsecure=0&fp=firefox#proxy-4
+vless://cfdece4b-8f92-0bb8-a9ff-ccc48dc92125@89.208.223.168:3443?security=reality&encryption=none&pbk=IsDi4aJ4kZQYpT7DxBGP1gluEyaFgPUz-6uGqLOZowc&headerType=&type=tcp&flow=xtls-rprx-vision&sni=admin.o3t.ru&allowInsecure=0&fp=qq#proxy-5
+hysteria2://capadm912be8e6%3AoOFamDlufuLeHFOMNHg5qoj1@212.227.235.66:8447?insecure=1&obfs=salamander&obfs-password=DPFFQi18XEIWDuvG&sni=vpn.local#proxy-6
