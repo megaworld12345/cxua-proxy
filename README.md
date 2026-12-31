@@ -12,45 +12,45 @@
 </div>
 
 > [!IMPORTANT]
-> **Last update (UTC):** 2026-12-31 22:10 UTC  
-> **Last update (MSK):** 2027-01-01 01:10 MSK
+> **Last update (UTC):** 2026-12-31 23:25 UTC  
+> **Last update (MSK):** 2027-01-01 02:25 MSK
 
 ### Live status
 
 | Metric | Value |
 |---|---|
-| Total alive servers | **37** |
+| Total alive servers | **40** |
 | VLESS servers | **27** |
-| Hysteria2 servers | **10** |
-| Russia-tagged servers | **6** |
-| Average ping (all) | **1583** ms |
-| Average ping (VLESS) | **1930** ms |
-| Average ping (Hysteria2) | **647** ms |
+| Hysteria2 servers | **13** |
+| Russia-tagged servers | **7** |
+| Average ping (all) | **996** ms |
+| Average ping (VLESS) | **1110** ms |
+| Average ping (Hysteria2) | **759** ms |
 | Best protocol right now | **Hysteria2** |
 | Connection quality | **🔴 Poor** |
 
-> **Recommendation:** Use **Hysteria2** right now — average ping **647 ms** vs VLESS **1930 ms**.
+> **Recommendation:** Use **Hysteria2** right now — average ping **759 ms** vs VLESS **1110 ms**.
 
 ### 📱 Mobile devices (from `all.txt`)
 
 | Metric | Value |
 |---|---|
-| Mobile-friendly servers | **37** |
-| Average mobile ping | **1583** ms |
+| Mobile-friendly servers | **40** |
+| Average mobile ping | **996** ms |
 | Mobile connection quality | **🔴 Poor** |
 | Best protocol for mobile right now | **Hysteria2** |
 
-> **Mobile recommendation:** Use **Hysteria2** on mobile right now — average ping **647 ms** vs VLESS **1930 ms**.
+> **Mobile recommendation:** Use **Hysteria2** on mobile right now — average ping **759 ms** vs VLESS **1110 ms**.
 
 #### Top 5 mobile servers
 
 | # | Ping (ms) | Protocol | Link |
 |---|---|---|---|
-| 1 | 61 | VLESS | vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@67.220.95.205:52014?&security=reality&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=chrome&sni=cloudflare.com&type=tcp&headerType=none&path=%2F#4FreeIran-04780824b2 |
-| 2 | 80 | VLESS | vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@185.155.103.207:52014?flow=xtls-rprx-vision&fp=chrome&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#4Jadi-63733959aa |
-| 3 | 130 | VLESS | vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@162.251.60.117:52014?flow=xtls-rprx-vision&security=reality&sni=cloudflare.com&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#4Mohsen-d952a6a734 |
-| 4 | 150 | VLESS | vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@38.91.101.87:52014?flow=xtls-rprx-vision&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#4Jadi-7727fda563 |
-| 5 | 166 | VLESS | vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@142.202.48.22:52014?flow=xtls-rprx-vision&fp=chrome&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#4Jadi-a299473d36 |
+| 1 | 66 | VLESS | vless://c4e087fa-e386-4cdd-8729-99325aabed64@95.169.5.53:2083?flow=xtls-rprx-vision&security=reality&sni=images.apple.com&fp=firefox&pbk=t5X2fAT2lvHCuBXZLlWIWlgIRXgAbZnjL0Av75flVXg&sid=2e484dbe1fda1923#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D |
+| 2 | 70 | VLESS | vless://39e0897b-2a25-4c76-844c-4daa8b0ad9f3@204.152.208.75:443?flow=xtls-rprx-vision&security=reality&sni=www.microsoft.com&fp=firefox&pbk=fg-XY1q5pghsGYiwtFb0YHAbciKUb4SztShK12iJVXU&sid=73d5253c134b7f70#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Los%20Angeles%20%7C%20%5BBL%5D |
+| 3 | 77 | Hysteria2 | `hysteria2://kM3ti3aVGPQUdk6Q@198.104.121.78:2053?sni=us.bubulf.xyz#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20New%20York%20%7C%20%5BBL%5D` |
+| 4 | 83 | VLESS | vless://db78b498-f9c7-4190-a895-21a3197723b4@154.44.15.208:443?flow=xtls-rprx-vision&security=reality&sni=www.cloudflare.com&fp=firefox&pbk=Zy4W-dPKKCHqmJaeUle4eS6WaZnomDmBG7oWM7HvQhw&sid=b2d63da4e7162433#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Los%20Angeles%20%28Central-Alameda%29%20%7C%20%5BBL%5D |
+| 5 | 97 | VLESS | vless://330c5b48-03e8-4d84-b7eb-4b08d2753d11@47.77.194.87:443?flow=xtls-rprx-vision&security=reality&sni=www.cloudflare.com&fp=firefox&pbk=oEOM6X4syw4a-oiJfNDR-bay72nCcT-ZBdo_8lj8E0E&sid=b09a2f4d1f4e72c9#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Minkler%20%7C%20%5BBL%5D |
 
 ### Subscription URLs
 
@@ -115,6 +115,3 @@ Pull requests are welcome. If you have working free nodes or improvements to the
 ### Star history
 
 If this repo helps you — give it a ⭐.
-
-
-also happy new year!
