@@ -12,45 +12,45 @@
 </div>
 
 > [!IMPORTANT]
-> **Last update (UTC):** 2026-12-31 10:22 UTC  
-> **Last update (MSK):** 2026-12-31 13:22 MSK
+> **Last update (UTC):** 2026-12-31 12:12 UTC  
+> **Last update (MSK):** 2026-12-31 15:12 MSK
 
 ### Live status
 
 | Metric | Value |
 |---|---|
-| Total alive servers | **30** |
-| VLESS servers | **20** |
+| Total alive servers | **28** |
+| VLESS servers | **18** |
 | Hysteria2 servers | **10** |
-| Russia-tagged servers | **3** |
-| Average ping (all) | **825** ms |
-| Average ping (VLESS) | **908** ms |
-| Average ping (Hysteria2) | **659** ms |
+| Russia-tagged servers | **5** |
+| Average ping (all) | **828** ms |
+| Average ping (VLESS) | **991** ms |
+| Average ping (Hysteria2) | **535** ms |
 | Best protocol right now | **Hysteria2** |
 | Connection quality | **🔴 Poor** |
 
-> **Recommendation:** Use **Hysteria2** right now — average ping **659 ms** vs VLESS **908 ms**.
+> **Recommendation:** Use **Hysteria2** right now — average ping **535 ms** vs VLESS **991 ms**.
 
 ### 📱 Mobile devices (from `all.txt`)
 
 | Metric | Value |
 |---|---|
-| Mobile-friendly servers | **30** |
-| Average mobile ping | **825** ms |
+| Mobile-friendly servers | **28** |
+| Average mobile ping | **828** ms |
 | Mobile connection quality | **🔴 Poor** |
 | Best protocol for mobile right now | **Hysteria2** |
 
-> **Mobile recommendation:** Use **Hysteria2** on mobile right now — average ping **659 ms** vs VLESS **908 ms**.
+> **Mobile recommendation:** Use **Hysteria2** on mobile right now — average ping **535 ms** vs VLESS **991 ms**.
 
 #### Top 5 mobile servers
 
 | # | Ping (ms) | Protocol | Link |
 |---|---|---|---|
-| 1 | 160 | VLESS | vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@157.254.251.16:52014?encryption=none&flow=xtls-rprx-vision&fp=chrome&headerType=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#4Jadi-9ef58231ff |
-| 2 | 163 | VLESS | vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.93.212.70:52014?flow=xtls-rprx-vision&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#4Mohsen-ed9267f500 |
-| 3 | 201 | VLESS | vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@68.67.199.106:52014?encryption=none&flow=xtls-rprx-vision&security=reality&sni=cloudflare.com&fp=chrome&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&type=tcp&headerType=none#4FreeIran-fa7501469d |
-| 4 | 254 | VLESS | vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@38.91.100.149:52014?security=reality&sni=cloudflare.com&fp=chrome&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#4Kian-89aac61e78 |
-| 5 | 432 | VLESS | vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@87.82.61.25:52014?security=reality&type=tcp&packetEncoding=xudp&sni=cloudflare.com&fp=random&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#%F0%9F%87%AC%F0%9F%87%A7GB_21%7C532KB%2Fs%7CM003-260806%20%5B8a31eda1b95c%5D |
+| 1 | 137 | VLESS | vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@169.197.141.57:52014?security=reality&type=tcp&packetEncoding=xudp&sni=cloudflare.com&fp=random&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#%F0%9F%87%BA%F0%9F%87%B8US_2725%7C811KB%2Fs%7CM003-260806%20%5B4427427767fc%5D |
+| 2 | 148 | VLESS | vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@169.197.141.139:52014?allowInsecure=1&flow=xtls-rprx-vision&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#4Sarina-20ae786052 |
+| 3 | 176 | VLESS | vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@169.197.141.27:52014?security=reality&type=tcp&packetEncoding=xudp&sni=cloudflare.com&fp=firefox&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#%E2%9D%93Other_3%7C707KB%2Fs%7CM003-260806%20%5B7ad1d5394979%5D |
+| 4 | 366 | Hysteria2 | `hysteria2://capadm912be8e6%3AoOFamDlufuLeHFOMNHg5qoj1@212.227.235.66:8444?sni=vpn.local&insecure=1&obfs=salamander&obfs-password=DPFFQi18XEIWDuvG#4Nika-15eafc4fce` |
+| 5 | 369 | Hysteria2 | `hysteria2://capadm402393c2%3Auk15uClm0Ae650GD90o5vUPU@51.89.194.151:8446?sni=vpn.local&insecure=1&obfs=salamander&obfs-password=z7p1VKRZWIVDbzXl#4Nika-2e6e11d13e` |
 
 ### Subscription URLs
 
