@@ -12,8 +12,8 @@
 </div>
 
 > [!IMPORTANT]
-> **Last update (UTC):** 2027-01-01 02:32 UTC  
-> **Last update (MSK):** 2027-01-01 05:32 MSK
+> **Last update (UTC):** 2027-01-01 03:55 UTC  
+> **Last update (MSK):** 2027-01-01 06:55 MSK
 
 ### Live status
 
@@ -22,35 +22,35 @@
 | Total alive servers | **40** |
 | VLESS servers | **29** |
 | Hysteria2 servers | **11** |
-| Russia-tagged servers | **10** |
-| Average ping (all) | **628** ms |
-| Average ping (VLESS) | **564** ms |
-| Average ping (Hysteria2) | **797** ms |
-| Best protocol right now | **VLESS** |
+| Russia-tagged servers | **8** |
+| Average ping (all) | **676** ms |
+| Average ping (VLESS) | **760** ms |
+| Average ping (Hysteria2) | **455** ms |
+| Best protocol right now | **Hysteria2** |
 | Connection quality | **🟠 Fair** |
 
-> **Recommendation:** Use **VLESS** right now — average ping **564 ms** vs Hysteria2 **797 ms**.
+> **Recommendation:** Use **Hysteria2** right now — average ping **455 ms** vs VLESS **760 ms**.
 
 ### 📱 Mobile devices (from `all.txt`)
 
 | Metric | Value |
 |---|---|
 | Mobile-friendly servers | **40** |
-| Average mobile ping | **628** ms |
+| Average mobile ping | **676** ms |
 | Mobile connection quality | **🟠 Fair** |
-| Best protocol for mobile right now | **VLESS** |
+| Best protocol for mobile right now | **Hysteria2** |
 
-> **Mobile recommendation:** Use **VLESS** on mobile right now — average ping **564 ms** vs Hysteria2 **797 ms**.
+> **Mobile recommendation:** Use **Hysteria2** on mobile right now — average ping **455 ms** vs VLESS **760 ms**.
 
 #### Top 5 mobile servers
 
 | # | Ping (ms) | Protocol | Link |
 |---|---|---|---|
-| 1 | 109 | Hysteria2 | `hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@vpn-us-004.fastervpn.world:443?insecure=1&sni=vpn-us-004.fastervpn.world#%F0%9F%87%BA%F0%9F%87%B8US_2905%7C898KB%2Fs%7CM003-260806%20%5B5d1c1682e3e8%5D` |
-| 2 | 128 | VLESS | vless://c85fdb03-cfe5-465e-9e94-07d65ccbe50d@23.94.48.228:2053?flow=xtls-rprx-vision&security=reality&sni=gateway.icloud.com&fp=firefox&pbk=foDh9raJbiGszQPMcuKNzYtn1PQdIvNmttzjbtOYP2s&sid=6904c6dc#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Marietta%20%7C%20%5BBL%5D |
-| 3 | 144 | VLESS | vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@169.197.141.29:52014?security=reality&sni=cloudflare.com&fp=firefox&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#4Jadi-456e55ed32 |
-| 4 | 182 | VLESS | vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@69.33.238.16:52014?flow=xtls-rprx-vision&fp=chrome&host=cloudflare.com&path=/&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#4Sarina-a8c725ea7b |
-| 5 | 265 | VLESS | vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@45.43.206.79:52014?flow=xtls-rprx-vision&fp=chrome&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#4Sarina-5e25e94677 |
+| 1 | 134 | VLESS | vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@38.91.100.235:52014?flow=xtls-rprx-vision&fp=chrome&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#4Jadi-93f4885b00 |
+| 2 | 139 | VLESS | vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@188.208.49.16:52014?flow=xtls-rprx-vision&fp=chrome&host=cloudflare.com&path=%2F&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#4Kian-02df87e2f0 |
+| 3 | 194 | VLESS | vless://0e7dac83-381e-45d7-8029-a016b4023581@74.208.55.79:2053?security=reality&pbk=uJFFIQoLQDAx8qUhwptf0Z1ZyO6qukNTo9b1asj1Wk0&sid=792f4a18f25a3fdb&fp=chrome&sni=www.apple.com#4Kian-66699b2649 |
+| 4 | 269 | VLESS | vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@50.3.39.16:52014?flow=xtls-rprx-vision&fp=chrome&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#4Sarina-03768056b6 |
+| 5 | 360 | Hysteria2 | `hysteria2://capadm912be8e6%3AoOFamDlufuLeHFOMNHg5qoj1@212.227.235.66:8444?sni=vpn.local&insecure=1&obfs=salamander&obfs-password=DPFFQi18XEIWDuvG#4Nika-15eafc4fce` |
 
 ### Subscription URLs
 

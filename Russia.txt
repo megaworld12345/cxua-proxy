@@ -1,12 +1,10 @@
 # profile-title: cxua-proxy
 # profile-update-interval: 1
-vless://06285b43-b428-4512-9e49-715154406d4a@plcdn-a1.msemse.ru:443?security=reality&encryption=none&pbk=0pHfu_qLUW9ZwWoc-XD86zA3eunem5_xCptVmBs3lTA&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=plcdn-a1.msemse.ru&sid=58b281371fb21d07#proxy-1
-vless://06285b43-b428-4512-9e49-715154406d4a@plcdn-a1.msemse.ru:443?&security=reality&flow=xtls-rprx-vision&pbk=0pHfu_qLUW9ZwWoc-XD86zA3eunem5_xCptVmBs3lTA&sid=58b281371fb21d07&fp=firefox&sni=plcdn-a1.msemse.ru&type=tcp&headerType=none&host=plcdn-a1.msemse.ru&path=%2F#proxy-2
-vless://7f99bae9-82c0-4bfd-beb9-05f3aa703cde@94.241.140.27:9446?flow=xtls-rprx-vision&security=reality&sni=moskva.taximaxim.ru&pbk=fx0SLgGEJiIDUdzxUGJb7jfB9jImHhVVus37d1_7bA8&sid=09a2b7070922e8e2&allowInsecure=0&fp=safari#proxy-3
-vless://f54d4410-29da-4de9-b815-a27630ebddb8@185.86.147.151:10451?flow=xtls-rprx-vision&security=reality&sni=passport.yandex.ru&pbk=7vCnf3zEJwCEYQOBg0SMnFGt6s9pO7xrIRe-Nb_0gXk&sid=5d83969d9d73dcbe&allowInsecure=0&fp=firefox#proxy-4
-vless://7f99bae9-82c0-4bfd-beb9-05f3aa703cde@94.241.140.27:9446?flow=xtls-rprx-vision&security=reality&sni=moskva.taximaxim.ru&pbk=fx0SLgGEJiIDUdzxUGJb7jfB9jImHhVVus37d1_7bA8&sid=09a2b7070922e8e2&allowInsecure=0&fp=firefox#proxy-5
-vless://06285b43-b428-4512-9e49-715154406d4a@fsdfgdfgr3.whitenw.net:9443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=smotrim.ru&pbk=hdMsL2G2p77AnAgkLhyrsHK64EUgbc4ZoxzjM6QaSTc&sid=a72e90b4&spx=%2F&fp=firefox#proxy-6
-vless://06285b43-b428-4512-9e49-715154406d4a@185.86.147.85:9443?encryption=none&flow=xtls-rprx-vision&pbk=hdMsL2G2p77AnAgkLhyrsHK64EUgbc4ZoxzjM6QaSTc&security=reality&sid=a72e90b4&sni=smotrim.ru&type=raw&fp=firefox#proxy-7
-vless://06285b43-b428-4512-9e49-715154406d4a@fsdfgdfgr3.whitenw.net:9443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=smotrim.ru&pbk=hdMsL2G2p77AnAgkLhyrsHK64EUgbc4ZoxzjM6QaSTc&sid=a72e90b4&spx=%2F&fp=edge#proxy-8
-vless://54219158-57ba-002a-bfb2-2186d2025912@yt4.zazazuza.ru:8443?type=grpc&security=reality&sni=strm.yandex.net&pbk=53LcNGTehd97scWZ90PRSnS8BArUwch98b2SOGMIvUI&sid=fbe2d169f20b&serviceName=google.storage.v2.Storage&mode=multi&allowInsecure=0&fp=edge#proxy-9
-hysteria2://capadm912be8e6%3AoOFamDlufuLeHFOMNHg5qoj1@212.227.235.66:8447?insecure=1&obfs=salamander&obfs-password=DPFFQi18XEIWDuvG&sni=vpn.local#proxy-10
+vless://7f99bae9-82c0-4bfd-beb9-05f3aa703cde@94.241.140.27:9446?flow=xtls-rprx-vision&security=reality&sni=moskva.taximaxim.ru&pbk=fx0SLgGEJiIDUdzxUGJb7jfB9jImHhVVus37d1_7bA8&sid=09a2b7070922e8e2&fp=safari#proxy-1
+vless://54219158-57ba-002a-bfb2-2186d2025912@yt4.zazazuza.ru:8443?type=grpc&security=reality&sni=strm.yandex.net&pbk=53LcNGTehd97scWZ90PRSnS8BArUwch98b2SOGMIvUI&sid=fbe2d169f20b&serviceName=google.storage.v2.Storage&mode=multi&allowInsecure=0&fp=chrome#proxy-2
+vless://7f99bae9-82c0-4bfd-beb9-05f3aa703cde@94.241.140.27:9446?flow=xtls-rprx-vision&security=reality&sni=moskva.taximaxim.ru&pbk=fx0SLgGEJiIDUdzxUGJb7jfB9jImHhVVus37d1_7bA8&sid=09a2b7070922e8e2&fp=firefox#proxy-3
+vless://a5d7a287-a9ff-415f-ab81-02e1a47b88e5@185.86.147.151:10451?flow=xtls-rprx-vision&security=reality&sni=passport.yandex.ru&pbk=7vCnf3zEJwCEYQOBg0SMnFGt6s9pO7xrIRe-Nb_0gXk&sid=5d83969d9d73dcbe&fp=chrome#proxy-4
+hysteria2://capadm912be8e6%3AoOFamDlufuLeHFOMNHg5qoj1@212.227.235.66:8444?sni=vpn.local&insecure=1&obfs=salamander&obfs-password=DPFFQi18XEIWDuvG#proxy-5
+hysteria2://fuONZkOyTqFgecj0pfrlpP12@130.78.30.86:8445?sni=app.cdninkerov.ru#proxy-6
+hysteria2://capadm912be8e6%3AoOFamDlufuLeHFOMNHg5qoj1@212.227.235.66:8447?insecure=1&obfs=salamander&obfs-password=DPFFQi18XEIWDuvG&sni=vpn.local#proxy-7
+hysteria2://NL2026hy@147.45.149.88:8443?insecure=0&sni=nl.nobelchat.ru&obfs=salamander&obfs-password=SalamanderNL2026#proxy-8
