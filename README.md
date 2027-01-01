@@ -12,45 +12,45 @@
 </div>
 
 > [!IMPORTANT]
-> **Last update (UTC):** 2027-01-01 03:55 UTC  
-> **Last update (MSK):** 2027-01-01 06:55 MSK
+> **Last update (UTC):** 2027-01-01 12:06 UTC  
+> **Last update (MSK):** 2027-01-01 15:06 MSK
 
 ### Live status
 
 | Metric | Value |
 |---|---|
 | Total alive servers | **40** |
-| VLESS servers | **29** |
-| Hysteria2 servers | **11** |
-| Russia-tagged servers | **8** |
-| Average ping (all) | **676** ms |
-| Average ping (VLESS) | **760** ms |
-| Average ping (Hysteria2) | **455** ms |
+| VLESS servers | **30** |
+| Hysteria2 servers | **10** |
+| Russia-tagged servers | **4** |
+| Average ping (all) | **1410** ms |
+| Average ping (VLESS) | **1528** ms |
+| Average ping (Hysteria2) | **1056** ms |
 | Best protocol right now | **Hysteria2** |
-| Connection quality | **🟠 Fair** |
+| Connection quality | **🔴 Poor** |
 
-> **Recommendation:** Use **Hysteria2** right now — average ping **455 ms** vs VLESS **760 ms**.
+> **Recommendation:** Use **Hysteria2** right now — average ping **1056 ms** vs VLESS **1528 ms**.
 
 ### 📱 Mobile devices (from `all.txt`)
 
 | Metric | Value |
 |---|---|
 | Mobile-friendly servers | **40** |
-| Average mobile ping | **676** ms |
-| Mobile connection quality | **🟠 Fair** |
+| Average mobile ping | **1410** ms |
+| Mobile connection quality | **🔴 Poor** |
 | Best protocol for mobile right now | **Hysteria2** |
 
-> **Mobile recommendation:** Use **Hysteria2** on mobile right now — average ping **455 ms** vs VLESS **760 ms**.
+> **Mobile recommendation:** Use **Hysteria2** on mobile right now — average ping **1056 ms** vs VLESS **1528 ms**.
 
 #### Top 5 mobile servers
 
 | # | Ping (ms) | Protocol | Link |
 |---|---|---|---|
-| 1 | 134 | VLESS | vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@38.91.100.235:52014?flow=xtls-rprx-vision&fp=chrome&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#4Jadi-93f4885b00 |
-| 2 | 139 | VLESS | vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@188.208.49.16:52014?flow=xtls-rprx-vision&fp=chrome&host=cloudflare.com&path=%2F&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#4Kian-02df87e2f0 |
-| 3 | 194 | VLESS | vless://0e7dac83-381e-45d7-8029-a016b4023581@74.208.55.79:2053?security=reality&pbk=uJFFIQoLQDAx8qUhwptf0Z1ZyO6qukNTo9b1asj1Wk0&sid=792f4a18f25a3fdb&fp=chrome&sni=www.apple.com#4Kian-66699b2649 |
-| 4 | 269 | VLESS | vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@50.3.39.16:52014?flow=xtls-rprx-vision&fp=chrome&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#4Sarina-03768056b6 |
-| 5 | 360 | Hysteria2 | `hysteria2://capadm912be8e6%3AoOFamDlufuLeHFOMNHg5qoj1@212.227.235.66:8444?sni=vpn.local&insecure=1&obfs=salamander&obfs-password=DPFFQi18XEIWDuvG#4Nika-15eafc4fce` |
+| 1 | 189 | VLESS | vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@79.127.248.74:52014?security=reality&sni=cloudflare.com&fp=chrome&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#4Kian-9ab5e1bcc8 |
+| 2 | 233 | VLESS | vless://0259b0b9-c954-4de2-988e-a5877b2cd6e5@151.101.129.242:443?&security=tls&fp=firefox&sni=adheres-scruple.quick-cdn.net&type=ws&headerType=none&host=adheres-scruple.quick-cdn.net&path=%2Fws#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D |
+| 3 | 237 | VLESS | vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@151.242.20.7:52014?flow=xtls-rprx-vision&fp=chrome&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#4Mohsen-d420099d7a |
+| 4 | 239 | VLESS | vless://abd924f4-132d-4ad3-ac2a-3aa01b8e5923@146.75.29.242:443?path=/ws&security=tls&alpn=http/1.1&encryption=none&insecure=0&host=minimize-evenness.cdn-content.com&fp=chrome&type=ws&allowInsecure=0&sni=minimize-evenness.cdn-content.com#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D |
+| 5 | 243 | VLESS | vless://7e8d6cdc-794e-4bfb-bda7-6d9be6a71435@barbered-mattocks.video-streams.org:443?security=tls&type=ws&encryption=none&sni=barbered-mattocks.video-streams.org&path=%2Fws&host=barbered-mattocks.video-streams.org&fp=chrome#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D |
 
 ### Subscription URLs
 
