@@ -11,3 +11,4 @@ https://raw.githubusercontent.com/megaworld12345/cxua-proxy/refs/heads/main/Russ
     https://cdn.statically.io/gh/megaworld12345/cxua-proxy/main/Russia.txt
     https://ghproxy.net/https://raw.githubusercontent.com/megaworld12345/cxua-proxy/refs/heads/main/Russia.txt
     https://gh-proxy.com/https://raw.githubusercontent.com/megaworld12345/cxua-proxy/refs/heads/main/Russia.txt
+    https://sobackofthewah.touwkaa11dosty.workers.dev/?url=https%3A%2F%2Fraw.githubusercontent.com%2Fmegaworld12345%2Fcxua-proxy%2Frefs%2Fheads%2Fmain%2FRussia.txt
