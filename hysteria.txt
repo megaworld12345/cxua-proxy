@@ -1,15 +1,13 @@
 # profile-title: cxua-proxy
 # profile-update-interval: 1
-hysteria2://kM3ti3aVGPQUdk6Q@198.104.121.78:2053?sni=us.bubulf.xyz#proxy-1
-hysteria2://35a9ecb40902c0046d5e3288fdd209a6@64.83.31.233:8443?sni=64.83.31.233#proxy-2
-hysteria2://39pV8Po7JIz0BOTJ6nS7P5VoT64jGdGK@104.224.169.240:8443?sni=vps.zxmoon.com#proxy-3
-hysteria2://fuONZkOyTqFgecj0pfrlpP12@130.78.30.86:8445?sni=app.cdninkerov.ru#proxy-4
-hysteria2://capadm912be8e6%3AoOFamDlufuLeHFOMNHg5qoj1@212.227.235.66:8447?insecure=1&obfs=salamander&obfs-password=DPFFQi18XEIWDuvG&sni=vpn.local#proxy-5
-hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@vpn-fr-001.fastervpn.world:443?insecure=1&sni=vpn-fr-001.fastervpn.world#proxy-6
-hysteria2://3a702d4d1de4949005d8431220e040fb@152.67.75.161:443?insecure=1&obfs=salamander&obfs-password=c13f29db6a638ad2b211b9ce2669ef27&sni=www.bing.com#proxy-7
-hysteria2://capadm912be8e6%3AoOFamDlufuLeHFOMNHg5qoj1@212.227.235.66:8444?sni=vpn.local&insecure=1&obfs=salamander&obfs-password=DPFFQi18XEIWDuvG#proxy-8
-hysteria2://capadm402393c2%3Auk15uClm0Ae650GD90o5vUPU@51.89.194.151:8446?sni=vpn.local&insecure=1&obfs=salamander&obfs-password=z7p1VKRZWIVDbzXl#proxy-9
-hysteria2://b652305a-0c63-4527-8cb3-0ea582076124@195.128.101.253:2443?insecure=1&sni=ka2.freeguard.org#proxy-10
-hysteria2://capadm541bb988%3AfWmRfOcUWJW7wS1SGhbAI1wv@89.163.239.238:8444?insecure=1&obfs=salamander&obfs-password=3EVwb0oCVHdstdqF&sni=vpn.local#proxy-11
-hysteria2://b652305a-0c63-4527-8cb3-0ea582076124@86.106.119.23:2443?sni=gr.freeguard.org#proxy-12
-hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@vpn-tw-002.fastervpn.world:443?insecure=1&sni=127.0.0.1#proxy-13
+hysteria2://cba11bd8-5b5f-436b-a006-3df053b31a83@109.107.189.78:443?sni=arena-pl.lalibobi.online#proxy-1
+hysteria2://capadm541bb988%3AfWmRfOcUWJW7wS1SGhbAI1wv@89.163.239.238:8444?insecure=1&obfs=salamander&obfs-password=3EVwb0oCVHdstdqF&sni=vpn.local#proxy-2
+hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@vpn-us-004.fastervpn.world:443?insecure=1&sni=vpn-us-004.fastervpn.world#proxy-3
+hysteria2://f50c6965-df53-46fb-8015-bb7633af6835@45.132.245.195:57733/?sni=qq.edgeo.site&insecure=1#proxy-4
+hysteria2://b652305a-0c63-4527-8cb3-0ea582076124@195.128.101.253:2443?insecure=1&sni=ka2.freeguard.org#proxy-5
+hysteria2://capadm912be8e6%3AoOFamDlufuLeHFOMNHg5qoj1@212.227.235.66:8447?insecure=1&obfs=salamander&obfs-password=DPFFQi18XEIWDuvG&sni=vpn.local#proxy-6
+hysteria2://capadm402393c2%3Auk15uClm0Ae650GD90o5vUPU@51.89.194.151:8446?sni=vpn.local&insecure=1&obfs=salamander&obfs-password=z7p1VKRZWIVDbzXl#proxy-7
+hysteria2://582a847f01e579fdf56d299f5ea7e080bb40988b434bd5b63c6f36175d2742fe@172.104.203.43:31443?insecure=1&obfs=salamander&obfs-password=DuyU1j1JaA426Xyo3yowNl1BWmghYQC2&sni=api.push.apple.com#proxy-8
+hysteria2://HowdyHysteria2023w0W@hysteria.udpgw.com:8443?insecure=1&obfs=salamander&obfs-password=HysteriaHowdy&sni=hysteria.udpgw.com#proxy-9
+hysteria2://usqmqUKJFIlCmvkCNSY64L3k@8.209.247.109:443?insecure=1&sni=bing.com#proxy-10
+hysteria2://d4ca9415f0eac7897472e1e5b86d2e96@promo.betust.net:443?allow_insecure=1&path=%2F&security=tls&sni=promo.betust.net#proxy-11
