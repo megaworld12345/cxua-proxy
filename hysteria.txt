@@ -1,13 +1,12 @@
 # profile-title: cxua-proxy
 # profile-update-interval: 1
-hysteria2://91df5a86-fcdd-11ef-94aa-f23c913c8d2b@2d9b04d5-tlsio0-tuklme-ueq.hk3.hyhuawei.com:443?sni=2d9b04d5-tlsio0-tuklme-ueq.hk3.hyhuawei.com&security=tls#proxy-1
-hysteria2://3a702d4d1de4949005d8431220e040fb@152.67.75.161:443?insecure=1&obfs=salamander&obfs-password=c13f29db6a638ad2b211b9ce2669ef27&sni=www.bing.com#proxy-2
-hysteria2://861726bb-c61a-b0e0-99fa-5ddfdcf21902@117776f2-tmm5c0-ttxkqc-e06r.hk3.hyhuawei.com:443?security=tls&insecure=0&sni=117776f2-tmm5c0-ttxkqc-e06r.hk3.hyhuawei.com#proxy-3
-hysteria2://e4499a62-0cfe-11eb-ad8c-f23c9164ca5d@e3a0c73a-tlsio0-tpftcp-13x18.hk3.hyhuawei.com:443?security=tls&insecure=0&sni=e3a0c73a-tlsio0-tpftcp-13x18.hk3.hyhuawei.com#proxy-4
-hysteria2://28a8a4d0-3e02-11eb-a8bf-f23c91cfbbc9@fc6ffc71-tmm5c0-ts3rye-mrtr.hk3.hyhuawei.com:443?sni=fc6ffc71-tmm5c0-ts3rye-mrtr.hk3.hyhuawei.com#proxy-5
-hysteria2://96c798f6-4645-11ee-b8a1-f23c9164ca5d@3eb19e9f-tmm5c0-u10a65-1os43.hk3.hyhuawei.com:443?sni=3eb19e9f-tmm5c0-u10a65-1os43.hk3.hyhuawei.com#proxy-6
-hysteria2://NL2026hy@147.45.149.88:8443?insecure=0&sni=nl.nobelchat.ru&obfs=salamander&obfs-password=SalamanderNL2026#proxy-7
-hysteria2://55cce5a4-56b7-11ee-af82-f23c9164ca5d@2b5baf6a-tlsio0-typ01r-1p0be.hk3.hyhuawei.com:443?security=tls&insecure=0&sni=2b5baf6a-tlsio0-typ01r-1p0be.hk3.hyhuawei.com#proxy-8
-hysteria2://a305ac08-d136-11ee-b6db-f23c91cfbbc9@5e293df6-tmm5c0-tujecz-1qkeg.hk3.hyhuawei.com:443?security=tls&insecure=0&sni=5e293df6-tmm5c0-tujecz-1qkeg.hk3.hyhuawei.com#proxy-9
-hysteria2://aed1cc24-351d-11ef-ba52-f23c9164ca5d@b503b615-tm96o0-tne5x4-1rfon.hk3.hyhuawei.com:443?sni=b503b615-tm96o0-tne5x4-1rfon.hk3.hyhuawei.com#proxy-10
-hysteria2://40639730-e027-11ea-87ad-f23c913c8d2b@e310c2d4-tpneo0-tsr0am-z93q.hk3.hyhuawei.com:443?security=tls&insecure=0&sni=e310c2d4-tpneo0-tsr0am-z93q.hk3.hyhuawei.com#proxy-11
+hysteria2://capadm402393c2%3Auk15uClm0Ae650GD90o5vUPU@51.89.194.151:8446?sni=vpn.local&insecure=1&obfs=salamander&obfs-password=z7p1VKRZWIVDbzXl#proxy-1
+hysteria2://d4ca9415f0eac7897472e1e5b86d2e96@50.7.38.243:443/?insecure=1&security=tls&sni=promo.betust.net#proxy-2
+hysteria2://dca14e9f-0501-4b65-b740-b801c09fd80c@zaobasg.890718.xyz:16435/?sni=maps.google.com&insecure=1#proxy-3
+hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@vpn-tw-002.fastervpn.world:443?insecure=1&sni=127.0.0.1#proxy-4
+hysteria2://2fdf0aa3-2133-471b-a20e-c1abcf3fee74@152.234.218.131:24446?sni=zerovpnn.duckdns.org#proxy-5
+hysteria2://5wnfo81jw35128k0@31.76.27.151:48295?insecure=0&sni=31.76.27.151&obfs=salamander&obfs-password=141bykif4148rtll#proxy-6
+hysteria2://b652305a-0c63-4527-8cb3-0ea582076124@86.106.119.23:2443?sni=gr.freeguard.org#proxy-7
+hysteria2://capadm912be8e6%3AoOFamDlufuLeHFOMNHg5qoj1@212.227.235.66:8445?sni=vpn.local&insecure=1&obfs=salamander&obfs-password=DPFFQi18XEIWDuvG#proxy-8
+hysteria2://capadma26f24cf%3A3ZtQ1zDfeljXsFWQUWI0y5Bi@51.77.217.70:8446?insecure=1&obfs=salamander&obfs-password=f60kKHxrdcf8Ic4W&sni=vpn.local#proxy-9
+hysteria2://dongtaiwang.com@62.210.124.146:22000?insecure=1&sni=www.microsoft.com#proxy-10
